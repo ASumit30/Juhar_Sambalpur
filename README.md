@@ -1,2 +1,85 @@
-# Sambalpur-City-Guide
-A local-first, community-built research foundation for a Sambalpur city guide.
+<div align="center">
+
+# Sambalpur City Guide
+
+### Everything you need to discover Sambalpur, in one place.
+
+A local-first guide being researched for residents, students and visitors.
+
+![Status: research in progress](https://img.shields.io/badge/status-research%20in%20progress-285c4d?style=for-the-badge)
+![Focus: Sambalpur](https://img.shields.io/badge/focus-Sambalpur%2C%20Odisha-d89a4b?style=for-the-badge)
+![Contributions welcome](https://img.shields.io/badge/community-contributions%20welcome-344d70?style=for-the-badge)
+
+[Explore the research](#the-research-so-far) · [Browse all files](docs/DATA_CATALOG.md) · [Contribute](CONTRIBUTING.md) · [What comes next](#what-comes-next)
+
+</div>
+
+---
+
+## The idea
+
+Someone arriving in Sambalpur should not have to piece together a dozen outdated pages to figure out how to get around, where to stay, or what to explore. This project brings those starting points together, adds local knowledge and makes the gaps visible.
+
+The first focus is **Sambalpur city and district**. Nearby places outside the district are included where they help someone travelling from Sambalpur and are labelled by district. The longer-term idea is to grow into a community-built Odisha guide, if the Sambalpur foundation proves useful.
+
+This is a **research repository**. It is not yet a live guide, booking service or navigation app. The files contain source-based leads and historical snapshots; they are not a guarantee that a place, service, price or route is currently available or safe.
+
+> **Before visiting:** check current access, permissions, safety and travel details with the responsible authority or operator. Being mentioned here does not establish that a walking route is open or suitable for independent hiking.
+
+## The research so far
+
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **31 research files**. It is a working collection, not a finished directory.
+
+| Phase | Area | Start here | Data folder |
+| --- | --- | --- | --- |
+| Foundation | Outdoor research, hikes and the initial mixed database | [Outdoor trails research (PDF)](research/00-foundation/Sambalpur%20Outdoor%20Trails%20Research.pdf) · [Starter database](research/00-foundation/Sambalpur_Research_Database.md) | [Foundation files](research/00-foundation/) |
+| 01 | City and district basics | [City basics report](research/01-city-basics/Sambalpur_Phase_01_City_Basics_Research.md) | [Phase 01 files](research/01-city-basics/) |
+| 02 | Arriving by rail, air, bus and road | [Arrival report](research/02-arriving/Sambalpur_Phase_02_Arriving_Research.md) | [Phase 02 files](research/02-arriving/) |
+| 03 | Local transport and Ama Bus | [Local transport report](research/03-local-transport/Sambalpur_Phase_03_Local_Transport_Research.md) · [Ama Bus report](research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Research.md) | [Phase 03 files](research/03-local-transport/) |
+| 04 | First-time visitor information and amenities | [Visitor report](research/04-first-time-visitors/Sambalpur_Phase_04_First_Time_Visitor_Research.md) | [Phase 04 files](research/04-first-time-visitors/) |
+| 05 | Accommodation, student housing and rentals | [Accommodation report](research/05-accommodation-and-housing/Sambalpur_Phase_05_Accommodation_Housing_Research.md) | [Phase 05 files](research/05-accommodation-and-housing/) |
+| 06 | Places to visit, heritage, landmarks and leads | [Places report](research/06-places-to-visit/Sambalpur_Phase_06_Places_to_Visit_Research.md) | [Phase 06 files](research/06-places-to-visit/) |
+| 07 | Nature, wildlife, water, hills and bird surveys | [Nature and wildlife report](research/07-nature-and-wildlife/Sambalpur_Phase_07_Nature_Wildlife_Research.md) | [Phase 07 files](research/07-nature-and-wildlife/) |
+
+The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each original research file.
+
+### Read the data carefully
+
+- **Historical is not live.** The Ama Bus departure table is an April 2026 snapshot, and the intercity bus search, prices, contact details and visitor information are dated observations. Check current services and costs before relying on them.
+- **A lead is not a verified listing.** Official sources, local observations and independent reports have different strengths. Source support is not the same as an on-the-ground check.
+- **A place is not automatically a trail.** A waterfall, hill, sanctuary or viewpoint does not establish a public hiking route, trailhead, distance, access permission or GPS track.
+- **Avoid double counting.** Some nature records already appear in the places research, and some records describe parts of the same site. The database counts entries, not necessarily unique destinations.
+- **District and access matter.** Nearby places may be outside Sambalpur district. Protected areas can have restrictions, and some sites have institution-specific rules; consult the reports and current authorities.
+- **Old sources can conflict.** The arrival research notes that Jharsuguda's airport is operational, and treats the former Sambalpur Road/Fatak station as historical rather than a current arrival stop. Recheck any later changes with the relevant authority.
+
+For how evidence is recorded and checked, see [Research and verification](docs/RESEARCH_AND_VERIFICATION.md).
+
+## What we want to build
+
+The proposed first website will help people find useful local information without needing to know Sambalpur already. Pages can bring together **places and outdoor experiences, transport, arrival help, accommodation and local essentials**, with sources and dates attached. Food, events, services and other sectors need their own research before they become reliable listings.
+
+For discovery, the envisioned filters include waterfalls, views, wildflowers, lakes, rivers, forests, wildlife, beaches, caves, hot springs, historic sites, rail trails, city walks, pub walks and events. **These are proposed categories, not claims that each exists or is accessible in Sambalpur.**
+
+Later, if we can collect and verify enough data, the project could add community-submitted experiences, GPS hike recording and hike statistics. None of those features has been built in this repository yet.
+
+## What comes next
+
+1. **Complete the research:** work through the remaining sectors and reconcile conflicting records.
+2. **Verify locally:** confirm locations, access, routes, opening hours and services with people and responsible organisations.
+3. **Design the first website:** make the information easy to browse on a phone, especially for a first-time visitor.
+4. **Invite community contributions:** make corrections and submissions easy to review, attribute and update.
+5. **Explore GPS and hiking statistics later:** only after the data, permissions and product foundations are ready.
+
+## Help make this useful
+
+Know a place, noticed an error or have more recent information? Open a [correction issue](https://github.com/ASumit30/Sambalpur-City-Guide/issues/new?template=correction.yml) or submit a [place or local tip](https://github.com/ASumit30/Sambalpur-City-Guide/issues/new?template=local-submission.yml). A clear source and the date you checked it help more than an unsupported claim. Please do not post private personal information or sensitive wildlife locations.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for what to include and how records are reviewed. All contributions should respect source rights and the privacy and safety of local communities.
+
+## Sources and reuse
+
+The reports and datasets link to the underlying sources wherever available. Those sources retain their own rights and terms; a link or public webpage is not permission to copy photographs, reviews, maps or complete databases. A project-wide licence for original work has **not yet been selected**.
+
+---
+
+Started by [A. Sumit Ranjan](https://github.com/ASumit30) · Built around Sambalpur, for the people who live here and the people finding their way here.

@@ -1,0 +1,28 @@
+name: Report a correction
+description: Help update or clarify information in the Sambalpur research.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping. Issues are public: please do not include private personal information or sensitive wildlife locations."
+  - type: input
+    id: record
+    attributes:
+      label: Record, place or file
+      description: Include a link, record ID or name, if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should be corrected?
+      description: Describe the existing information and the more accurate version.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and date checked
+      description: Add source links or describe your first-hand observation and when it was made. Note any uncertainty.
+    validations:
+      required: true

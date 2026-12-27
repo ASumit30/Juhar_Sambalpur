@@ -1,0 +1,28 @@
+name: Suggest a place or local tip
+description: Share a source-backed lead for the Sambalpur guide.
+title: "Local suggestion: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please avoid private personal information, sensitive wildlife locations and photos or text you cannot share."
+  - type: input
+    id: name
+    attributes:
+      label: Name and area
+      description: Include the district and alternate names if known.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should people know?
+      description: Describe the place or service and separate confirmed details from anything uncertain.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Sources or personal observation
+      description: Include links or explain when you last visited. For a trail, include any known access and permission requirements.
+    validations:
+      required: true

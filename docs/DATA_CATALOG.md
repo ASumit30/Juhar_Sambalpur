@@ -1,0 +1,46 @@
+# Research data catalogue
+
+The 31 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+
+The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
+
+| File | Records | Purpose and limitations |
+| --- | ---: | --- |
+| [Sambalpur Outdoor Trails Research.pdf](../research/00-foundation/Sambalpur%20Outdoor%20Trails%20Research.pdf) | — | Original outdoor research: candidate hikes, guided walks and destinations; includes nearby districts and unverified leads. |
+| [Sambalpur_Research_Database.json](../research/00-foundation/Sambalpur_Research_Database.json) | — | Structured companion to the starter database; verify geography and route evidence per record. |
+| [Sambalpur_Research_Database.md](../research/00-foundation/Sambalpur_Research_Database.md) | — | Human-readable starter database of places, hikes, food, culture, services and arrival leads. |
+| [Sambalpur_Phase_01_City_Basics_Research.md](../research/01-city-basics/Sambalpur_Phase_01_City_Basics_Research.md) | — | City/district orientation, geography, history, culture, institutions and source conflicts. |
+| [Sambalpur_Phase_01_Research_Records.csv](../research/01-city-basics/Sambalpur_Phase_01_Research_Records.csv) | 74 | Structured city-basics evidence and source records. |
+| [Sambalpur_Phase_02_Arrival_Records.csv](../research/02-arriving/Sambalpur_Phase_02_Arrival_Records.csv) | 44 | Stations, airports, bus terminals, road corridors, service examples and source leads. |
+| [Sambalpur_Phase_02_Arriving_Research.md](../research/02-arriving/Sambalpur_Phase_02_Arriving_Research.md) | — | Rail, air, intercity bus and road arrival research, including known source conflicts. |
+| [Sambalpur_Phase_02_Bus_Snapshot_2026-12-28.csv](../research/02-arriving/Sambalpur_Phase_02_Bus_Snapshot_2026-12-28.csv) | 37 | Date-specific intercity bus search for journeys on 28 December 2026; not a live timetable or current fares. |
+| [Sambalpur_Phase_03_Bus_Routes.csv](../research/03-local-transport/Sambalpur_Phase_03_Bus_Routes.csv) | 24 | Source-reported Ama Bus route observations; selected stops are not a verified route sequence. |
+| [Sambalpur_Phase_03_Local_Transport_Research.md](../research/03-local-transport/Sambalpur_Phase_03_Local_Transport_Research.md) | — | Local transport, interchange, Ama Bus and first/last-mile research. |
+| [Sambalpur_Phase_03_Transport_Records.csv](../research/03-local-transport/Sambalpur_Phase_03_Transport_Records.csv) | 33 | Local transport services, information sources and verification leads. |
+| [Sambalpur_Ama_Bus_Fare_And_Pass_References.csv](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Fare_And_Pass_References.csv) | 81 | Source-reported fare and pass references; current applicability is unverified. |
+| [Sambalpur_Ama_Bus_Historical_Departures_2026-04-01.csv](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Historical_Departures_2026-04-01.csv) | 657 | Historical source departures effective in April 2026; not current schedule data. |
+| [Sambalpur_Ama_Bus_Research.md](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Research.md) | — | Detailed Ama Bus source analysis, route coverage and limitations. |
+| [Sambalpur_Ama_Bus_Stops.csv](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Stops.csv) | 629 | Candidate stops from source documents; OCR and stop order require verification. |
+| [Sambalpur_Ama_Bus_Research_Bundle.zip](../research/03-local-transport/archive/Sambalpur_Ama_Bus_Research_Bundle.zip) | — | Preserved earlier Ama Bus research bundle. The individual files are easier to inspect; check file dates and versions. |
+| [Sambalpur_Phase_04_First_Time_Visitor_Research.md](../research/04-first-time-visitors/Sambalpur_Phase_04_First_Time_Visitor_Research.md) | — | Orientation, travel basics, communication, money, assistance and amenities. |
+| [Sambalpur_Phase_04_Public_Toilet_Leads.csv](../research/04-first-time-visitors/Sambalpur_Phase_04_Public_Toilet_Leads.csv) | 68 | Source-listed public toilet leads; location, operation and usability require checks. |
+| [Sambalpur_Phase_04_Visitor_Records.csv](../research/04-first-time-visitors/Sambalpur_Phase_04_Visitor_Records.csv) | 54 | First-time visitor services and source-supported information. |
+| [Sambalpur_Phase_05_Accommodation_Housing_Research.md](../research/05-accommodation-and-housing/Sambalpur_Phase_05_Accommodation_Housing_Research.md) | — | Accommodation, hostels, institutional stays, student housing and rental research. |
+| [Sambalpur_Phase_05_Accommodation_Records.csv](../research/05-accommodation-and-housing/Sambalpur_Phase_05_Accommodation_Records.csv) | 87 | Accommodation and housing records; availability, contacts and eligibility can change. |
+| [Sambalpur_Phase_05_Advertised_Price_Snapshots.csv](../research/05-accommodation-and-housing/Sambalpur_Phase_05_Advertised_Price_Snapshots.csv) | 4 | Dated advertised price snapshots, not current or representative market prices. |
+| [Sambalpur_Phase_05_District_Directory_Leads.csv](../research/05-accommodation-and-housing/Sambalpur_Phase_05_District_Directory_Leads.csv) | 32 | Historical district directory leads; phone numbers and current operation are unverified. |
+| [Sambalpur_Phase_06_Places_Records.csv](../research/06-places-to-visit/Sambalpur_Phase_06_Places_Records.csv) | 59 | Places and site-component records; some locations are outside the district or need identity/access verification. |
+| [Sambalpur_Phase_06_Places_to_Visit_Research.md](../research/06-places-to-visit/Sambalpur_Phase_06_Places_to_Visit_Research.md) | — | Places, attractions, heritage, visitor details and unresolved questions. |
+| [Sambalpur_Phase_06_Verification_Issues.csv](../research/06-places-to-visit/Sambalpur_Phase_06_Verification_Issues.csv) | 17 | Specific conflicts and follow-up questions for place research. |
+| [Sambalpur_Phase_06_Visitor_Info_Snapshots.csv](../research/06-places-to-visit/Sambalpur_Phase_06_Visitor_Info_Snapshots.csv) | 7 | Source-reported visitor details captured as dated snapshots. |
+| [Sambalpur_Phase_07_Hirakud_Bird_Census.csv](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Hirakud_Bird_Census.csv) | 12 | Dated Hirakud bird survey/census snapshots; survey areas can cross district boundaries. |
+| [Sambalpur_Phase_07_Nature_Places.csv](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Nature_Places.csv) | 50 | Nature place and landscape leads; many overlap with phase 06. |
+| [Sambalpur_Phase_07_Nature_Wildlife_Research.md](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Nature_Wildlife_Research.md) | — | Nature, wildlife, protected areas, bird census sources and visitor-access caveats. |
+| [Sambalpur_Phase_07_Wildlife_Observations.csv](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Wildlife_Observations.csv) | 32 | Source-reported wildlife observations, not current presence guarantees. |
+
+## Reading this collection
+
+- A source or observation may be historical. Check its date and use the responsible authority or operator for current information.
+- Many nature records cross-reference phase 06. Avoid adding their row counts together as a count of unique attractions.
+- Addresses, business contacts, prices, coordinates and access details must be rechecked before being offered to visitors.
+- [File manifest](RESEARCH_FILE_MANIFEST.csv) lists original file paths, sizes and SHA-256 checksums.
