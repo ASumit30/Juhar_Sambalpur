@@ -1,6 +1,6 @@
 <div align="center">
 
-# Sambalpur City Guide
+# Juhar SAMBALPUR
 
 ### Everything you need to discover Sambalpur, in one place.
 

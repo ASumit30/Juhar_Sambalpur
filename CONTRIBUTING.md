@@ -1,4 +1,4 @@
-# Contributing to the Sambalpur City Guide
+# Contributing to Juhar SAMBALPUR
 
 Local knowledge is welcome. The most valuable contribution is something specific that another person can check: a corrected address, a changed bus route, a source for an opening time or a first-hand report with a recent date.
 
