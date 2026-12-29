@@ -1,0 +1,16 @@
+issue_id,priority,subject,next_action
+V01,High,Market dates and hours,Confirm Kamlibazar Sunday listing and daily market status with vendors or SMC.
+V02,High,Potential duplicates,"I.G. Market, Burla Market and Daily Market Burla may overlap; do not merge without local evidence."
+V03,High,Outlet identity,Repeated chain names and similarly named Bastralaya shops may be distinct or duplicates; confirm operator and address.
+V04,High,Public access,Agricultural RMC yards and wholesale markets are not automatically visitor retail sites.
+V05,High,Handloom authenticity,GI registration is not evidence that each garment or seller is certified.
+V06,High,Artisan consent,"Obtain permission before entering workshops or publishing photographs, personal data or stories."
+V07,Medium,Source freshness,"Old directories, tenders, map listings and project documents may be outdated."
+V08,High,Station landmark,Former Sambalpur Road/Fatak station is not an assumed operating station; treat map references as historical locality clues.
+V09,Medium,Hours and prices,"Confirm current hours, stock, costs, returns and payment options directly."
+V10,Medium,Accessibility,"Check wheelchair access, toilets, crowding and safe walking connections."
+V11,Medium,Geographic coverage,"Add independently verified district-block and village markets, especially outside the city and Burla."
+V12,Medium,Business fairness,"Listings are leads, not rankings, guarantees or endorsements; offer an equitable correction process."
+V13,High,Event schedules,Pallishree and Lok Mahotsav planning documents have venue and date ambiguities; obtain final official programmes.
+V14,Medium,Source rights,"Do not copy reviews, photographs or bulk third-party databases without rights."
+V15,High,Conflicting directory locations,Sri Shakti Pustak Bhandar appears in Gole Bazar map results and Budharaja in an older directory; establish whether there are branches or mismatched records.
