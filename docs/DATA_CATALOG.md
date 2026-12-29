@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 45 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 46 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -52,6 +52,8 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_09_Cultural_Places.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Cultural_Places.csv) | 24 | Heritage and institutional places plus unverified map leads. |
 | [Sambalpur_Phase_09_Verification_Issues.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Verification_Issues.csv) | 19 | Date, location, identity, access, attribution and community-review questions. |
 | [Sambalpur_Phase_09_Source_Register.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Source_Register.csv) | 31 | Source links, publishers and evidence limitations. |
+
+| [Sambalpur_Phase_10_Shopping_Markets_Research.md](../research/10-shopping-and-markets/Sambalpur_Phase_10_Shopping_Markets_Research.md) | — | Initial shopping, market and handloom leads; additional research and local checks needed. |
 
 ## Reading this collection
 
