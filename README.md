@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **31 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **37 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ Each phase contains a written report and the supporting structured records. Toge
 | 05 | Accommodation, student housing and rentals | [Accommodation report](research/05-accommodation-and-housing/Sambalpur_Phase_05_Accommodation_Housing_Research.md) | [Phase 05 files](research/05-accommodation-and-housing/) |
 | 06 | Places to visit, heritage, landmarks and leads | [Places report](research/06-places-to-visit/Sambalpur_Phase_06_Places_to_Visit_Research.md) | [Phase 06 files](research/06-places-to-visit/) |
 | 07 | Nature, wildlife, water, hills and bird surveys | [Nature and wildlife report](research/07-nature-and-wildlife/Sambalpur_Phase_07_Nature_Wildlife_Research.md) | [Phase 07 files](research/07-nature-and-wildlife/) |
+| 08 | Food, cafés, food heritage and eating-place leads | [Food and cafés report](research/08-food-and-cafes/Sambalpur_Phase_08_Food_Cafes_Research.md) | [Phase 08 files](research/08-food-and-cafes/) |
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each original research file.
 
@@ -56,7 +57,7 @@ For how evidence is recorded and checked, see [Research and verification](docs/R
 
 ## What we want to build
 
-The proposed first website will help people find useful local information without needing to know Sambalpur already. Pages can bring together **places and outdoor experiences, transport, arrival help, accommodation and local essentials**, with sources and dates attached. Food, events, services and other sectors need their own research before they become reliable listings.
+The proposed first website will help people find useful local information without needing to know Sambalpur already. Pages can bring together **places and outdoor experiences, transport, arrival help, accommodation and local essentials**, with sources and dates attached. Food research has begun; events, services and other sectors need further research before they become reliable listings.
 
 For discovery, the envisioned filters include waterfalls, views, wildflowers, lakes, rivers, forests, wildlife, beaches, caves, hot springs, historic sites, rail trails, city walks, pub walks and events. **These are proposed categories, not claims that each exists or is accessible in Sambalpur.**
 
@@ -72,7 +73,7 @@ Later, if we can collect and verify enough data, the project could add community
 
 ## Help make this useful
 
-Know a place, noticed an error or have more recent information? Open a [correction issue](https://github.com/ASumit30/Sambalpur-City-Guide/issues/new?template=correction.yml) or submit a [place or local tip](https://github.com/ASumit30/Sambalpur-City-Guide/issues/new?template=local-submission.yml). A clear source and the date you checked it help more than an unsupported claim. Please do not post private personal information or sensitive wildlife locations.
+Know a place, noticed an error or have more recent information? Open a [correction issue](https://github.com/ASumit30/Juhar_Sambalpur/issues/new?template=correction.yml) or submit a [place or local tip](https://github.com/ASumit30/Juhar_Sambalpur/issues/new?template=local-submission.yml). A clear source and the date you checked it help more than an unsupported claim. Please do not post private personal information or sensitive wildlife locations.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for what to include and how records are reviewed. All contributions should respect source rights and the privacy and safety of local communities.
 

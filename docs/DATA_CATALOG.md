@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 31 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 37 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -37,6 +37,13 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_07_Nature_Places.csv](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Nature_Places.csv) | 50 | Nature place and landscape leads; many overlap with phase 06. |
 | [Sambalpur_Phase_07_Nature_Wildlife_Research.md](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Nature_Wildlife_Research.md) | — | Nature, wildlife, protected areas, bird census sources and visitor-access caveats. |
 | [Sambalpur_Phase_07_Wildlife_Observations.csv](../research/07-nature-and-wildlife/Sambalpur_Phase_07_Wildlife_Observations.csv) | 32 | Source-reported wildlife observations, not current presence guarantees. |
+
+| [Sambalpur_Phase_08_Food_Cafes_Research.md](../research/08-food-and-cafes/Sambalpur_Phase_08_Food_Cafes_Research.md) | — | Food heritage, local dining leads, source conflicts and methods; not field-verified. |
+| [Sambalpur_Phase_08_Food_Place_Leads.csv](../research/08-food-and-cafes/Sambalpur_Phase_08_Food_Place_Leads.csv) | 118 | Map, directory and reporting leads in Sambalpur district; names and operating status need confirmation. |
+| [Sambalpur_Phase_08_Dish_Records.csv](../research/08-food-and-cafes/Sambalpur_Phase_08_Dish_Records.csv) | 27 | Dish names, cultural context, ingredient cautions and sources; not a current menu. |
+| [Sambalpur_Phase_08_Price_Snapshots.csv](../research/08-food-and-cafes/Sambalpur_Phase_08_Price_Snapshots.csv) | 3 | Dated platform cost-for-two estimates, including an outlet whose identity remains unresolved. |
+| [Sambalpur_Phase_08_Area_Clusters.csv](../research/08-food-and-cafes/Sambalpur_Phase_08_Area_Clusters.csv) | 6 | Broad area groupings and source-listed lead counts, not precise geographic boundaries. |
+| [Sambalpur_Phase_08_Verification_Issues.csv](../research/08-food-and-cafes/Sambalpur_Phase_08_Verification_Issues.csv) | 13 | Identity, date, access, source, ingredient, pricing and reuse questions. |
 
 ## Reading this collection
 

@@ -1,0 +1,7 @@
+cluster_id,area_group,description,scope_notes,place_lead_count,checked_ist
+SBP-F08-A01,Sambalpur urban area,Gole Bazar / Dalaipara / Khetrajpur / Ainthapali / Budharaja and nearby,"Restaurant, sweets, breakfast and street-food leads; do not assume all carry traditional cuisine.",51,2026-12-29
+SBP-F08-A02,Burla / Jyoti Vihar area,"Burla town, daily market, university area and Hirakud station vicinity","Cafés, tiffin and restaurant leads; the station-side area is not the same as Hirakud town.",23,2026-12-29
+SBP-F08-A03,Hirakud town area,Hirakud town and 768016 listings,Restaurant and fast-food leads; verify named locality and address.,9,2026-12-29
+SBP-F08-A04,Maneswar area,Maneswar / Kanteipali / Halipali / Gunderpur leads,Fewer results; check district and exact settlement names.,4,2026-12-29
+SBP-F08-A05,Kuchinda area,Kuchinda / Kochinda / Kundapasi results,"Café, tiffin and restaurant leads; nearby district and locality spelling should be checked.",15,2026-12-29
+SBP-F08-A06,Rairakhol / Redhakhol area,Redhakhol / Rairakhol and road corridor,"Food, sweets and dhaba leads; verify access, identity and district.",16,2026-12-29
