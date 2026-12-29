@@ -51,7 +51,7 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_09_People_Language_Crafts.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_People_Language_Crafts.csv) | 12 | Cultural people, language and craft context with uncertainty notes. |
 | [Sambalpur_Phase_09_Cultural_Places.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Cultural_Places.csv) | 24 | Heritage and institutional places plus unverified map leads. |
 | [Sambalpur_Phase_09_Verification_Issues.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Verification_Issues.csv) | 19 | Date, location, identity, access, attribution and community-review questions. |
-| [Sambalpur_Phase_09_Source_Register.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Source_Register.csv) | 30 | Source links, publishers and evidence limitations. |
+| [Sambalpur_Phase_09_Source_Register.csv](../research/09-culture-and-heritage/Sambalpur_Phase_09_Source_Register.csv) | 31 | Source links, publishers and evidence limitations. |
 
 ## Reading this collection
 

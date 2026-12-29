@@ -18,7 +18,7 @@ The [event snapshots](Sambalpur_Phase_09_Event_Snapshots.csv) preserve each stat
 - **Sambalpuri Din** is associated with 1 August and writer Satya Narayan Bohidar. He was born in Sonepur, in present-day Subarnapur, and spent formative and creative years in Sambalpur. Do not describe every cultural figure from western Odisha as Sambalpur-born.
 - The festival file also records Eid al-Fitr, Eid al-Adha and Muharram because the district cultural page names them. Karam Puja is included from cultural research, Puspuni from a historical census reference, and Christmas as a community-reported lead. Local Christian, Adivasi and other community traditions deserve fuller research and direct review; this file is not an exhaustive representation.
 
-Sources: [district cultural overview](https://sambalpur.odisha.gov.in/en/tourism/culture-Heritage), [district personalities](https://sambalpur.odisha.gov.in/en/about-district/eminent-personalities), [2026 Nuakhai report](https://sambadenglish.com/latest-news/nuakhai-festival-nabanna-offering-at-maa-samaleswari-temple-on-september-15-12496601), [2026 Sital Sasthi report](https://www.newindianexpress.com/states/odisha/2026/Jun/13/stage-set-for-odishas-sital-sasthi-over-7500-artistes-to-take-part-in-festival).
+Sources: [district cultural overview](https://sambalpur.odisha.gov.in/en/tourism/culture-Heritage), [district personalities](https://sambalpur.odisha.gov.in/en/about-district/eminent-personalities), [2026 Nuakhai announcement](https://sambadenglish.com/latest-news/nuakhai-festival-nabanna-offering-at-maa-samaleswari-temple-on-september-15-12496601), [same-day Nuakhai report](https://theprint.in/india/odisha-celebrates-agrarian-festival-nuakhai-prez-murmu-extends-greetings/3042912/), [2026 Sital Sasthi report](https://www.newindianexpress.com/states/odisha/2026/Jun/13/stage-set-for-odishas-sital-sasthi-over-7500-artistes-to-take-part-in-festival).
 
 ## Art, performers and livelihoods
 
@@ -62,6 +62,6 @@ These are proposals for the later website; the current repository is research, n
 | [People, language and crafts](Sambalpur_Phase_09_People_Language_Crafts.csv) | 12 | Context records with geographic and uncertainty notes. |
 | [Cultural places](Sambalpur_Phase_09_Cultural_Places.csv) | 24 | Source-backed heritage, institutional sites and unverified map leads. |
 | [Verification issues](Sambalpur_Phase_09_Verification_Issues.csv) | 19 | Follow-ups, source conflicts and community review needs. |
-| [Source register](Sambalpur_Phase_09_Source_Register.csv) | 30 | Publishers, direct links, source types and limitations. |
+| [Source register](Sambalpur_Phase_09_Source_Register.csv) | 31 | Publishers, direct links, source types and limitations. |
 
 Counts describe records, **not** unique events, sites, people, artists or communities. Blank field-verified dates mean there was no ground check. All source descriptions are original summaries; linked sources retain their own rights.
