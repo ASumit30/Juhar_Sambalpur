@@ -35,7 +35,7 @@ Emergency numbers should be clearly separated from hospital office numbers. Faci
 | [Public facility source records](Sambalpur_Phase_12_Public_Facility_Source_Records.csv) | 47 | 45 older state-list records and two historical RTI leads; potential overlap. |
 | [Map leads](Sambalpur_Phase_12_Map_Leads.csv) | 90 | Unverified research candidates, not current clinical listings. |
 | [Contact references](Sambalpur_Phase_12_Contact_References.csv) | 7 | Emergency and administrative numbers, with roles and sources. |
-| [Source register](Sambalpur_Phase_12_Source_Register.csv) | 15 | Source links and limitations. |
+| [Source register](Sambalpur_Phase_12_Source_Register.csv) | 16 | Source links and limitations. |
 | [Verification issues](Sambalpur_Phase_12_Verification_Issues.csv) | 16 | Conflicts and publication gates for high-stakes information. |
 
 These counts are not counts of unique operational facilities. Refresh emergency numbers and get district health authority or provider confirmation before deploying any patient-facing feature.
@@ -43,3 +43,7 @@ These counts are not counts of unique operational facilities. Refresh emergency 
 ## Further source checks — 30 December 2026
 
 A [2025 district NHM notice](https://sambalpur.odisha.gov.in/sites/default/files/2025-07/Adv%20No-1495%2C%20Dt-09.07.2025.pdf) identifies DHH in Modipada. The notice and DHH contact page give different PINs, so a current PIN and patient entrance remain unverified. The [government RTI district directory](https://rtiodisha.gov.in/Districts/28) also labels Debeipali and Themra as CHCs; an older Health Department list calls them PHCs. These government records strengthen historical identity but do not establish current classification or available services. Check the health authority before advising patients.
+
+## Further update — 2026 procurement source
+
+A [13 March 2026 state works notice](https://pc.odisha.gov.in/sites/default/files/2026-03/BID-30_1117_13.03.2026.pdf#page=4) calls Themra and Debeipali CHCs and names other facilities. The [11 extracted source observations](Sambalpur_Phase_12_2026_Tender_Facility_Observations.csv) are not verified new facilities, proof of completed works or evidence of current clinical services. Possible name matches to older PHC/UPHC entries need human confirmation.

@@ -20,3 +20,7 @@ This review addresses known gaps in Phases 1–12. It is online desk research, n
 - **Earlier phases:** accommodation, public toilets, accessibility, outdoor permissions, visitor facilities and pricing require dated operator or field checks. Respect district boundaries, local consent and third-party rights.
 
 The dataset is useful for designing a source-backed guide, but treating all leads as confirmed would make the product misleading. Re-check dates, eligibility and safety before public release.
+
+## Follow-up after this audit
+
+The [30 December source follow-up](Sambalpur_Research_Followup_2026-12-30.md) adds 18 school code-bearing records and 11 healthcare tender observations, with evidence limitations and unresolved checks. Two school-issued codes were absent from the historical subset; a 2026 works notice provides newer CHC classification evidence.

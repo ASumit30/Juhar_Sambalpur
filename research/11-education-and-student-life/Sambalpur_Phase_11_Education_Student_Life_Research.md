@@ -61,3 +61,7 @@ New file: [School source records](Sambalpur_Phase_11_School_Source_Records.csv) 
 ## Update — UDISE-derived historical dataset
 
 On 30 December 2026, we extracted [1,513 source records](Sambalpur_Phase_11_UDISE_Historical_Schools.csv) with unique UDISE school codes from the India Data Portal's open-attribution UDISE resource. The school academic year is unknown and 145 records have no subdistrict value; source-reported status is not current verification. Seven of the earlier 67 entries have [normalized exact-name candidates](Sambalpur_Phase_11_UDISE_Name_Candidates.csv); none has been automatically merged. Read the [source and licence notes](Sambalpur_Phase_11_UDISE_Source_Notes.md) before using the data. The counts may overlap and must not be summed without reconciliation. Current school recognition, class availability and admissions still require authoritative current checks.
+
+## Follow-up — source-backed UDISE code checks
+
+A [30 December follow-up](../verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-30.md) compares 18 school records with code-bearing government documents. Sixteen codes occur in the historical snapshot; two school-issued codes for OAV Chinimahul and OAV Penthbahal do not. Three 2025 procurement class ranges differ from the historical source, and need current checks. These are evidence records, not a current school count. The original 67-row name-only candidate file remains unchanged and must be read as such.

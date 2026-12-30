@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **70 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **73 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -49,6 +49,8 @@ Each phase contains a written report and the supporting structured records. Toge
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
 
 The [cross-phase verification audit](research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.md) adds an 18 December 2026 Ama Bus timetable snapshot, a historical UDISE-derived school dataset and a source-backed review of outstanding gaps.
+
+The [latest source follow-up](research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-30.md) adds school identifier checks and 2026 healthcare facility evidence.
 
 ### Read the data carefully
 
