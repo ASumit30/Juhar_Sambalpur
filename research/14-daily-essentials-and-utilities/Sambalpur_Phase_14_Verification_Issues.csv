@@ -1,0 +1,25 @@
+issue_id,priority,topic,what_remains,suggested_source,status,checked_ist
+P14-I01,Critical,Electricity hazards,Confirm current public power emergency channels and how callers report fallen lines.,TPWODL official contacts and local provider,Open,2026-12-30
+P14-I02,High,Electricity coverage,Map actual TPWODL consumer and subdivision coverage without inferring every address.,Provider service area and account lookup,Open,2026-12-30
+P14-I03,High,Electricity offices,"Reconfirm Budharaja and Kalibari counter locations, services and hours; charter is historical.",TPWODL customer service,Open,2026-12-30
+P14-I04,High,WATCO locality jurisdiction,Confirm urban ward and surrounding Burla/Hirakud coverage and billing responsible party.,WATCO and municipal authority,Open,2026-12-30
+P14-I05,High,Rural water,Obtain current RWSS contact channels by block/village and gram panchayat.,District RWSS and local authorities,Open,2026-12-30
+P14-I06,High,Water supply,"Obtain verified neighbourhood schedules, outage reporting and water-quality advice.",WATCO and water authority,Open,2026-12-30
+P14-I07,High,LPG distributor coverage,"Obtain authoritative current Indane, HP Gas and Bharatgas distributor names and service areas.",Each oil company official locator,Open,2026-12-30
+P14-I08,High,LPG safety,Recheck 1906 and provider emergency instructions before public product launch.,Oil company official safety pages,Open,2026-12-30
+P14-I09,High,Broadband coverage,Confirm provider serviceability at individual addresses; test offers separately.,Individual internet providers,Open,2026-12-30
+P14-I10,Medium,Internet costs,"Record installation, taxes, equipment, data policies and renewal terms only as dated snapshots.",Provider current terms and bills,Open,2026-12-30
+P14-I11,High,Postal PINs,"Reconfirm active post offices, exact addresses and address-specific PINs.",India Post current locator,Open,2026-12-30
+P14-I12,Medium,Postal facilities,"Verify which counters provide banking, Aadhaar, passport or other services; do not infer.",India Post and concerned agency,Open,2026-12-30
+P14-I13,High,Bank and ATM directory,"Collect official branch and ATM IDs, address, accessibility and currency of operation.",Individual banks,Open,2026-12-30
+P14-I14,High,Bank dispute process,"Check the current RBI scheme, maintainability, special timelines and grievance portal.",Reserve Bank of India,Open,2026-12-30
+P14-I15,High,Local business accuracy,"Verify every local lead’s name, category, operational status, locality and service availability.",Provider and local field check,Open,2026-12-30
+P14-I16,High,Source and reuse rights,"Check Google Maps/place data, photos and other third-party terms before website reuse; seek consent if needed.",Source terms and rights holder,Open,2026-12-30
+P14-I17,Medium,Washmart PIN conflict,Resolve 768002 on business page versus 768003 on a map result before showing a PIN.,Business and India Post,Open,2026-12-30
+P14-I18,High,Trade competence,Establish appropriate electrical qualifications and insurance; do not infer them from a map category.,Provider and relevant licensing authority,Open,2026-12-30
+P14-I19,Medium,Repair privacy,"Develop device handover, consent and privacy guidance without collecting account passwords.",Responsible repair providers and privacy review,Open,2026-12-30
+P14-I20,Medium,Inclusive access,"Check wheelchair access, language support, cash options and assisted-service availability.",Each service and users with accessibility needs,Open,2026-12-30
+P14-I21,Medium,Languages,"Review Odia, Sambalpuri/Kosli, Hindi and English wording with local speakers.",Local community reviewers,Open,2026-12-30
+P14-I22,Medium,Maintenance,"Assign named maintainers, review dates and a reporting route for stale details.",Project maintainers,Open,2026-12-30
+P14-I23,Medium,Service fees,Verify charges and avoid presenting untimed snapshots as current.,Responsible provider,Open,2026-12-30
+P14-I24,High,Disaster linkage,Connect utility outage information to the future public-safety phase without inventing live status.,District emergency authorities and utilities,Open,2026-12-30

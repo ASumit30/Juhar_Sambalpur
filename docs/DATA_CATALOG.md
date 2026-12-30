@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 79 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 85 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -91,6 +91,12 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_13_Administrative_Units.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Administrative_Units.csv) | 21 | Source-listed subdivisions, blocks and tahasils; no boundaries or counters inferred. |
 | [Sambalpur_Phase_13_Source_Register.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Source_Register.csv) | 35 | Primary sources and limitations for this phase. |
 | [Sambalpur_Phase_13_Verification_Issues.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Verification_Issues.csv) | 16 | Unresolved eligibility, address, jurisdiction, fee and access checks. |
+| [Sambalpur_Phase_14_Daily_Essentials_Utilities_Research.md](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Daily_Essentials_Utilities_Research.md) | — | Daily essentials report with source limitations and resident journeys. |
+| [Sambalpur_Phase_14_Service_Records.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Service_Records.csv) | 30 | Service starting points with sources and unresolved details. |
+| [Sambalpur_Phase_14_Office_And_Contact_Observations.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Office_And_Contact_Observations.csv) | 15 | Dated official contact and office observations; not field verified. |
+| [Sambalpur_Phase_14_Local_Service_Leads.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Local_Service_Leads.csv) | 20 | Unverified candidate businesses; reuse rights and accuracy require checks. |
+| [Sambalpur_Phase_14_Source_Register.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Source_Register.csv) | 26 | Provider, government and regulator sources with evidence limitations. |
+| [Sambalpur_Phase_14_Verification_Issues.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Verification_Issues.csv) | 24 | Open jurisdiction, accuracy, safety, access and licensing checks. |
 
 ## Reading this collection
 
