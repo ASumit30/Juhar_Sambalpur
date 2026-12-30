@@ -8,7 +8,7 @@ The [district colleges and universities directory](https://sambalpur.odisha.gov.
 
 Examples of higher education include [VSSUT Burla](https://www.vssut.ac.in/), [Sambalpur University at Jyoti Vihar](https://www.suniv.ac.in/), [Gangadhar Meher University](https://www.gmuniversity.ac.in/) and [IIM Sambalpur](https://iimsambalpur.ac.in/). The district directory additionally lists the College of Agriculture at Chipilima, Government Women's College Sambalpur, Lajpat Rai Law College, Kuchinda College and Government ITI Hirakud. Institutions have different admission processes; do not imply that one exam or portal serves all programmes.
 
-For schools, [PM SHRI KV No. 1 Sambalpur](https://no1sambalpur.kvs.ac.in/en/contact-us/) lists its Baraipali location, while [CBSE's record for JNV Sambalpur](https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/1540013) lists the Chipilima/Goshala area. These are examples, not a ranking or full school survey. Further district-directory pages and board-specific sources are needed.
+For schools, [PM SHRI KV No. 1 Sambalpur](https://no1sambalpur.kvs.ac.in/en/contact-us/) lists its Baraipali location, while [CBSE's record for JNV Sambalpur](https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/1540013) lists the Chipilima/Goshala area. These are examples, not a ranking or full school survey. The district directory pages have now been captured, while full UDISE+ and board-specific coverage still requires reconciliation.
 
 ## Important source conflict: IIM campus
 
@@ -41,7 +41,19 @@ Useful proposed filters: area, institution type, school/college/training, course
 | --- | ---: | --- |
 | [Institution leads](Sambalpur_Phase_11_Institution_Leads.csv) | 47 | Directory records and two independently sourced schools; incomplete district coverage. |
 | [Library leads](Sambalpur_Phase_11_Library_Leads.csv) | 15 | Map records with possible duplicates and unknown eligibility. |
-| [Student resources](Sambalpur_Phase_11_Student_Resources.csv) | 13 | Official admissions, scholarships, libraries, university and skills resources. |
-| [Verification issues](Sambalpur_Phase_11_Verification_Issues.csv) | 14 | Specific questions to resolve locally and online. |
+| [Student resources](Sambalpur_Phase_11_Student_Resources.csv) | 20 | Official admissions, scholarships, libraries, university and skills resources. |
+| [Verification issues](Sambalpur_Phase_11_Verification_Issues.csv) | 16 | Specific questions to resolve locally and online. |
 
-Next research priorities: complete the paginated school directory, verify affiliations and rural-block coverage, confirm public library policies, and gather year-specific admission and scholarship information without assuming universal eligibility.
+Next research priorities: reconcile the district directory against UDISE+ and RTE, verify affiliations and rural-block coverage, confirm public library policies, and gather year-specific admission and scholarship information without assuming universal eligibility.
+
+## School-directory completion and stronger local evidence — 30 December 2026
+
+The district school directory contains **57 entries across pages 0–5**, with page 6 returning no entries when checked. All 57 are now captured in the [school source records](Sambalpur_Phase_11_School_Source_Records.csv), including the locality as stated by the source. These records are a snapshot of what the district site listed, **not all schools in Sambalpur**. Ten overlap with the first-page school entries in the earlier institution file, and are cross-referenced. Check [UDISE+](https://www.udiseplus.gov.in/) and Odisha's [RTE school-information portal](https://rteparadarshi.odisha.gov.in/odisha/general-information) for broader coverage and current identity.
+
+The same file adds nine Odisha Adarsha Vidyalaya source records across the district's nine blocks from the [OAVS 2026–27 list](https://oav.edu.in/uploads/OAVGOL/NOTIFICATION_OAVGOL_20251114091127.pdf#page=21), plus [PM SHRI KV No. 2 Sambalpur](https://no2sambalpur.kvs.ac.in/en/) in Burla. The 67 rows are source records, not proven distinct operating schools. For Dhankauda, the list calls the school OAV Kalamati while a [school disclosure](https://oav.edu.in/oav-m.php?GROUP_CODE=OAVBDS&type=) calls it OAV Badsinghari at Kalamati; confirm the relationship. Current admissions, grades and campus locations need checking.
+
+[Sambalpur Public Library](https://sbplib.in/new-about-us/) describes a reading room adjacent to C.S.B. Zilla School; its [membership page](https://sbplib.in/about/membership/) describes membership terms. A [district RTI manual](https://rtiodisha.gov.in/Pages/printAllManual/office_id:5797/lang:) separately refers to a public District Library; the relationship between them and their present hours remains unconfirmed. Treat published fees and schedules as potentially stale.
+
+[NSCB College's own contact page](https://nscbcollegesbp.org/college-contact/) and the district directory place the Sambalpur institution in Putibandha, Dhanupali. The [higher-education list](https://dhe.odisha.gov.in/en/government-colleges/list-of-govt-colleges/govt-degree-colleges?page=2) places a similarly named degree college under Rengali. This is unresolved; do not assume they are two institutions or silently correct the government list.
+
+New file: [School source records](Sambalpur_Phase_11_School_Source_Records.csv) — 67 source rows, including 57 district entries, nine OAV records and KV No. 2. No ground checks or comprehensive UDISE+ matching have been performed.

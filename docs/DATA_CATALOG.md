@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 54 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 55 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -62,8 +62,10 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_11_Education_Student_Life_Research.md](../research/11-education-and-student-life/Sambalpur_Phase_11_Education_Student_Life_Research.md) | — | Education, student resources, admissions, libraries and limitations. |
 | [Sambalpur_Phase_11_Institution_Leads.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Institution_Leads.csv) | 47 | District directory leads and two schools; not exhaustive. |
 | [Sambalpur_Phase_11_Library_Leads.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Library_Leads.csv) | 15 | Map leads; duplicates and access unverified. |
-| [Sambalpur_Phase_11_Student_Resources.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Student_Resources.csv) | 13 | Official portals and institutional resources; current rules vary. |
-| [Sambalpur_Phase_11_Verification_Issues.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Verification_Issues.csv) | 14 | Institution identity, admissions, library access and privacy follow-ups. |
+| [Sambalpur_Phase_11_Student_Resources.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Student_Resources.csv) | 20 | Official portals and institutional resources; current rules vary. |
+| [Sambalpur_Phase_11_Verification_Issues.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Verification_Issues.csv) | 16 | Institution identity, admissions, library access and privacy follow-ups. |
+
+| [Sambalpur_Phase_11_School_Source_Records.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_School_Source_Records.csv) | 67 | District school directory snapshot and separately sourced OAV and KV records; overlaps possible. |
 
 ## Reading this collection
 

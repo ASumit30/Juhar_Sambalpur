@@ -4,12 +4,14 @@ V02,High,Library duplicates,University-library map names and Prof. B. Behera lab
 V03,High,Institutional access,University libraries and study rooms are not automatically available to outside students.
 V04,High,Scholarships,"Rules, deadlines, eligibility and amounts are scheme- and year-specific; do not promise awards."
 V05,High,Admissions,SAMS covers participating programmes; institutions and courses can use different admissions pathways.
-V06,High,District school coverage,Only first school-directory page recorded; complete paginated school inventory remains outstanding.
+V06,High,District school coverage,"District directory pages 0–5 captured (57 rows); reconcile against UDISE+ and RTE, as district directory is incomplete."
 V07,High,Old directory records,"Check current institution names, affiliations, approvals, campuses and operation against institutions and official regulators."
-V08,Medium,Institution identity,District lists Netaji Subhash Chandra Bose College in Dhanupali while the government degree list names one in Rengali; confirm whether different institutions.
-V09,Medium,Public library names,"District Library and Sambalpur Public Library may be distinct; confirm identity, public access and hours."
+V08,Medium,Institution identity,"NSCB College contact page and district directory give Putibandha, Dhanupali; state higher-education directory lists similarly named college under Rengali. Confirm whether an error or different institutions."
+V09,Medium,Public library names,Sambalpur Public Library describes a location adjacent to C.S.B. Zilla School; district RTI manual describes a District Library. Confirm identities and current access.
 V10,Medium,Student services,"Hostels, rentals, transport, food, safety and fees need dated operator evidence and should link to earlier phases."
 V11,High,Minor student privacy,"Do not collect or publish student names, contacts, class lists or exact private residential information."
 V12,Medium,Rural coverage,"Research more school, college and study-space access across Bamra, Kuchinda, Rairakhol, Jamankira and other blocks."
 V13,Medium,Examination and placement claims,Use official year-specific results; do not present promotional statistics as validated outcomes.
 V14,Medium,Accessibility,"Confirm eligibility, fees, wheelchair access and current opening hours with each operator."
+V15,High,OAV Dhankauda naming,2026–27 list names OAV Kalamati while disclosure names OAV Badsinghari at Kalamati; confirm whether aliases or distinct schools.
+V16,High,School-source overlap,First 10 district schools cross-reference institution records; OAV and other records may overlap. Match official UDISE identifiers before counting unique schools.
