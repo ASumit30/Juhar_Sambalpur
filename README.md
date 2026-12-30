@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **49 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **54 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -43,6 +43,7 @@ Each phase contains a written report and the supporting structured records. Toge
 | 08 | Food, cafés, food heritage and eating-place leads | [Food and cafés report](research/08-food-and-cafes/Sambalpur_Phase_08_Food_Cafes_Research.md) | [Phase 08 files](research/08-food-and-cafes/) |
 | 09 | Culture, festivals, arts, language, crafts and heritage | [Culture and heritage report](research/09-culture-and-heritage/Sambalpur_Phase_09_Culture_Heritage_Research.md) | [Phase 09 files](research/09-culture-and-heritage/) |
 | 10 | Shopping and markets — online research | [Shopping and markets report](research/10-shopping-and-markets/Sambalpur_Phase_10_Shopping_Markets_Research.md) | [Phase 10 files](research/10-shopping-and-markets/) |
+| 11 | Education and student life | [Education and student life report](research/11-education-and-student-life/Sambalpur_Phase_11_Education_Student_Life_Research.md) | [Phase 11 files](research/11-education-and-student-life/) |
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each original research file.
 
