@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 94 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 103 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -106,6 +106,15 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_15_Alert_And_Information_Sources.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Alert_And_Information_Sources.csv) | 9 | Official alert and historic information sources; no live feed implemented. |
 | [Sambalpur_Phase_15_Source_Register.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Source_Register.csv) | 28 | Government and provider sources with specific evidence limits. |
 | [Sambalpur_Phase_15_Verification_Issues.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Verification_Issues.csv) | 26 | Open emergency, shelter, data quality, access and publication checks. |
+| [Sambalpur_Phase_16_Jobs_Skills_Enterprise_Research.md](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Jobs_Skills_Enterprise_Research.md) | — | Jobs, skills, entrepreneurship and source limitations. |
+| [Sambalpur_Phase_16_Career_And_Business_Pathways.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Career_And_Business_Pathways.csv) | 16 | Official starting points; not verified open applications. |
+| [Sambalpur_Phase_16_Local_Office_Observations.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Local_Office_Observations.csv) | 7 | Dated local office observations; no calls or field checks. |
+| [Sambalpur_Phase_16_Local_Skill_Institution_Leads.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Local_Skill_Institution_Leads.csv) | 9 | Historical training leads; current affiliation and admissions unverified. |
+| [Sambalpur_Phase_16_Employer_And_Industry_Leads.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Employer_And_Industry_Leads.csv) | 5 | Organisation and facility leads; not live vacancies or unique employer totals. |
+| [Sambalpur_Phase_16_Enterprise_And_Incubation_Resources.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Enterprise_And_Incubation_Resources.csv) | 9 | Incubation and livelihood resources; intake and eligibility need checking. |
+| [Sambalpur_Phase_16_Dated_Opportunity_Observations.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Dated_Opportunity_Observations.csv) | 4 | Upcoming or historical observations; no open application verified. |
+| [Sambalpur_Phase_16_Source_Register.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Source_Register.csv) | 37 | Government and provider references with evidence limitations. |
+| [Sambalpur_Phase_16_Verification_Issues.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Verification_Issues.csv) | 26 | Open accuracy, eligibility, safety, privacy and maintenance work. |
 
 ## Reading this collection
 

@@ -1,0 +1,27 @@
+issue_id,priority,topic,open_check,suggested_source,status,checked_ist
+P16-I01,High,Niyojan Setu access,Confirm the current official portal works and how Sambalpur job seekers and employers register.,State skill department and district office,Open,2026-12-30
+P16-I02,High,District employment office,"Confirm counter, public phone, opening hours, accessibility and actual registration process.",District Skill Development-cum-Employment Office,Open,2026-12-30
+P16-I03,High,Knowledge Hub,"Check whether the career centre, library and counselling described on an older page operate now.",District employment office,Open,2026-12-30
+P16-I04,High,Individual vacancies,"Verify employer identity, eligibility, closing time, application URL and location before listing any opening.",Issuer of each official notice,Open,2026-12-30
+P16-I05,High,Job fraud,"Document a moderation, scam reporting and takedown process; never collect OTPs or passwords.","NCS, cybercrime portal and project maintainers",Open,2026-12-30
+P16-I06,High,Recruitment expiry,"Automatically expire dated notices and display original date, latest check and corrections.",Project maintainers,Open,2026-12-30
+P16-I07,High,RRB migration,Find and verify the new Bhubaneswar board-specific URL; do not treat the old rrbbbs site as current.,Railway Recruitment Board and Ministry of Railways,Open,2026-12-30
+P16-I08,High,Apprenticeship eligibility,Distinguish Apprenticeship India and NATS; verify qualification and programme-specific requirements.,Relevant apprenticeship authority,Open,2026-12-30
+P16-I09,High,ITI identities,Verify every 2024 exam-mapping institution name and code against current DGT/SAMS and the institution.,SAMS and training authorities,Open,2026-12-30
+P16-I10,High,ITI offerings,"Verify current affiliation, trades, seats, fee, accessibility and admission dates; exam centres are not addresses.","DGT, SAMS and institutions",Open,2026-12-30
+P16-I11,High,Skill India Centre,"Confirm current location, operating authority, approved courses, eligibility and intake in Majhipalli.",Skill India Centre and NSDC,Open,2026-12-30
+P16-I12,High,I-Hub co-incubation,"Confirm cohort launch, applications, selection, funding conditions and latest partner eligibility.",IIM Sambalpur I-Hub and institutional E-Cells,Open,2026-12-30
+P16-I13,High,I-Hub grant language,Do not present up to INR 5 lakh as guaranteed funding or automatic admission.,Programme operator,Open,2026-12-30
+P16-I14,Medium,Other incubation organisations,Confirm present Sambalpur University Startup Forum and VSSUT cell status and access.,Institutions,Open,2026-12-30
+P16-I15,High,DIC office,"Verify present office services, phone, hours, address and whether appointments are needed.",MSME department / district industries office,Open,2026-12-30
+P16-I16,High,Udyam protection,Link the official Udyam portal and distinguish free registration from separately charged services.,MSME ministry,Open,2026-12-30
+P16-I17,High,Scheme terms,"Check scheme rules, eligibility, repayments, interest, guarantees and current notices before any funding comparison.",Relevant authority and financial institutions,Open,2026-12-30
+P16-I18,Medium,Employer locations,Confirm each organisation’s present operating sites and official careers channel; no jobs inferred.,Each organisation,Open,2026-12-30
+P16-I19,Medium,Informal livelihoods,"Research local weavers, artisans, SHGs and small businesses with consent and avoid only listing large employers.",Local associations and responsible agencies,Open,2026-12-30
+P16-I20,Medium,Rural coverage,Expand blocks and rural institutions without treating the 2024 candidate list as exhaustive.,District skill and employment office,Open,2026-12-30
+P16-I21,Medium,Fairness and accessibility,"Check language, accessibility, gender inclusion, disabled access and offline application options.",Service providers and community reviewers,Open,2026-12-30
+P16-I22,Medium,Privacy and consent,"Avoid storing CVs, identity documents, phone numbers and sensitive applicant details unless essential and consented.",Project maintainers,Open,2026-12-30
+P16-I23,High,Moderation,"Verify employer submissions and provide correction, expiry and removal pathways.",Project maintainers,Open,2026-12-30
+P16-I24,Medium,Reuse rights,"Check terms and licences before importing job boards, photos, descriptions or databases.",Source operators,Open,2026-12-30
+P16-I25,Medium,Review ownership,"Assign named owners and review dates for portals, programmes, employers and job notices.",Project maintainers,Open,2026-12-30
+P16-I26,Medium,Local demand evidence,"Interview employers and job seekers before claiming shortages, salaries or startup market size.",Local businesses and community,Open,2026-12-30
