@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 61 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 70 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -71,8 +71,17 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_12_Public_Facility_Source_Records.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Public_Facility_Source_Records.csv) | 47 | Historical government facility records; status unverified. |
 | [Sambalpur_Phase_12_Map_Leads.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Map_Leads.csv) | 90 | Healthcare map leads; not verified for patient use. |
 | [Sambalpur_Phase_12_Contact_References.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Contact_References.csv) | 7 | Emergency and administrative contact references; roles differ. |
-| [Sambalpur_Phase_12_Source_Register.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Source_Register.csv) | 13 | Documentary sources and limitations. |
+| [Sambalpur_Phase_12_Source_Register.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Source_Register.csv) | 15 | Documentary sources and limitations. |
 | [Sambalpur_Phase_12_Verification_Issues.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Verification_Issues.csv) | 16 | Emergency, identity, licensing, current service and privacy checks. |
+| [Sambalpur_Ama_Bus_Departures_2026-12-18.csv](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Departures_2026-12-18.csv) | 767 | Dated CRUT terminal departures; source anomalies retained and current operation unverified. |
+| [Sambalpur_Ama_Bus_Route_Terminals_2026-12-18.csv](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_Route_Terminals_2026-12-18.csv) | 36 | Directional source rows for 18 route variants; not live service. |
+| [Sambalpur_Ama_Bus_December_2026_Source_Notes.md](../research/03-local-transport/ama-bus/Sambalpur_Ama_Bus_December_2026_Source_Notes.md) | — | Operator document provenance, source anomalies and interpretation. |
+| [Sambalpur_Phase_11_UDISE_Historical_Schools.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_UDISE_Historical_Schools.csv) | 1513 | UDISE-derived historical school snapshot; academic year uncertain. |
+| [Sambalpur_Phase_11_UDISE_Name_Candidates.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_UDISE_Name_Candidates.csv) | 67 | Conservative exact-name candidate crosswalk; not verified matches. |
+| [Sambalpur_Phase_11_UDISE_Source_Notes.md](../research/11-education-and-student-life/Sambalpur_Phase_11_UDISE_Source_Notes.md) | — | Source vintage, query, ODC-BY attribution and limitations. |
+| [Sambalpur_Research_Gap_Audit_2026-12-30.md](../research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.md) | — | Cross-phase evidence update and outstanding verification. |
+| [Sambalpur_Research_Gap_Audit_2026-12-30.csv](../research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.csv) | 24 | Prioritised research findings and remaining verification tasks. |
+| [Sambalpur_Cross_Phase_Record_Links.csv](../research/verification-and-reconciliation/Sambalpur_Cross_Phase_Record_Links.csv) | 64 | Existing cross-references and provider-ID identity candidates. |
 
 ## Reading this collection
 

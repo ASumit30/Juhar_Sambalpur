@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **61 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **70 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -46,11 +46,13 @@ Each phase contains a written report and the supporting structured records. Toge
 | 11 | Education and student life | [Education and student life report](research/11-education-and-student-life/Sambalpur_Phase_11_Education_Student_Life_Research.md) | [Phase 11 files](research/11-education-and-student-life/) |
 | 12 | Healthcare and emergency help | [Healthcare and emergency report](research/12-healthcare-and-emergency/Sambalpur_Phase_12_Healthcare_Emergency_Research.md) | [Phase 12 files](research/12-healthcare-and-emergency/) |
 
-The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each original research file.
+The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
+
+The [cross-phase verification audit](research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.md) adds an 18 December 2026 Ama Bus timetable snapshot, a historical UDISE-derived school dataset and a source-backed review of outstanding gaps.
 
 ### Read the data carefully
 
-- **Historical is not live.** The Ama Bus departure table is an April 2026 snapshot, and the intercity bus search, prices, contact details and visitor information are dated observations. Check current services and costs before relying on them.
+- **Historical is not live.** The Ama Bus departure tables include April and December 2026 snapshots, and the intercity bus search, prices, contact details and visitor information are dated observations. Check current services and costs before relying on them.
 - **A lead is not a verified listing.** Official sources, local observations and independent reports have different strengths. Source support is not the same as an on-the-ground check.
 - **A place is not automatically a trail.** A waterfall, hill, sanctuary or viewpoint does not establish a public hiking route, trailhead, distance, access permission or GPS track.
 - **Avoid double counting.** Some nature records already appear in the places research, and some records describe parts of the same site. The database counts entries, not necessarily unique destinations.
@@ -61,7 +63,7 @@ For how evidence is recorded and checked, see [Research and verification](docs/R
 
 ## What we want to build
 
-The proposed first website will help people find useful local information without needing to know Sambalpur already. Pages can bring together **places and outdoor experiences, transport, arrival help, accommodation and local essentials**, with sources and dates attached. Food, culture and heritage research have begun; event schedules, services and other sectors need further research before they become reliable listings.
+The proposed first website will help people find useful local information without needing to know Sambalpur already. Pages can bring together **places and outdoor experiences, transport, arrival help, accommodation and local essentials**, with sources and dates attached. Food, culture, shopping, education and healthcare research is also available; current events, services and other changeable listings need ongoing verification.
 
 For discovery, the envisioned filters include waterfalls, views, wildflowers, lakes, rivers, forests, wildlife, beaches, caves, hot springs, historic sites, rail trails, city walks, pub walks and events. **These are proposed categories, not claims that each exists or is accessible in Sambalpur.**
 

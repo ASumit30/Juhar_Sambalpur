@@ -1,11 +1,11 @@
 # Sambalpur Ama Bus — detailed research and data
 
-**Research checked:** 27 December 2026, India time  
+**Research checked:** 27 December 2026; timetable rechecked 30 December 2026, India time  
 **Scope:** Ama Bus routes and passenger information relevant to Sambalpur, Burla, Hirakud and connected nearby towns. This is a desk-research collection for the future city website. No site visit, calls, bookings, app test or live bus check was performed.
 
 ## Read this before using the data
 
-**The current timetable, exact fares and actual running status are not established.** CRUT's [official link page](https://linktr.ee/crut_bbsr) lists Sambalpur stops and a separate timetable, both described as effective 1 December 2026. The [December stop document](https://ugc.production.linktr.ee/1ad7bb6a-a6e2-41c4-94d8-4128eb11cbab_Ama-Bus-Sambalpur-Details-Stoppages-W.e.f-01.12.2026.pdf) was readable; the linked December timetable PDF returned HTTP 404 on 27 December. This is a snapshot, not proof the link remains broken.
+**A newer official timetable has been located; live running status and current fares remain unverified.** CRUT's [link page](https://linktr.ee/crut_bbsr) labels its Sambalpur timetable 1 December 2026, but the embedded [PDF](https://ugc.production.linktr.ee/f04d0007-0068-44b8-b86f-5b8a1c929a96_Ama-Bus-Sambalpur-Schedule---w.e.f.18.12.2026.pdf) is headed effective 18 December 2026. We transcribed 767 terminal departures across 18 variants; see the [December source note](Sambalpur_Ama_Bus_December_2026_Source_Notes.md), [departure records](Sambalpur_Ama_Bus_Departures_2026-12-18.csv) and [terminal summaries](Sambalpur_Ama_Bus_Route_Terminals_2026-12-18.csv). The old 1 December timetable URL still returned 404 when checked 30 December. The PDF is a dated schedule, not proof of current operation.
 
 The stops PDF produced column-flattened text. Its source-extract position is **not** a verified physical stop sequence or direction of travel. Route numbers 211 and 214 have split OCR headings and were associated with secondary route listings; both need a visual check. Every extracted stop remains a candidate until the original document and real boarding position are checked. Do not infer GPS points, travel time or accessibility.
 
@@ -21,6 +21,8 @@ The stops PDF produced column-flattened text. Its source-extract position is **n
 Files: `Sambalpur_Phase_03_Bus_Routes.csv`, `Sambalpur_Ama_Bus_Stops.csv`, `Sambalpur_Ama_Bus_Historical_Departures_2026-04-01.csv`, `Sambalpur_Ama_Bus_Fare_And_Pass_References.csv` and `Sambalpur_Phase_03_Transport_Records.csv`.
 
 ## Route inventory
+
+**Newer source:** The 18 December timetable conflicts with earlier stop-document endpoint labels for routes 208 and 210. See the December source note; the older observations below remain historical.
 
 A listing proves only that a document listed the service on a stated date. The December document does not cover every earlier number and omission is not evidence of cancellation. Selected via points below are not a verified order.
 
@@ -72,7 +74,7 @@ The 657 departure observations were extracted from a [third-party-hosted copy of
 | 209 | 39 |
 | 210 | 48 |
 
-These are counts of printed departure entries, **not fleet size or proof of daily frequency**. Do not publish them as today's timetable. The newer December timetable could not be retrieved, so no current time list has been invented.
+These are counts of printed departure entries, **not fleet size or proof of daily frequency**. Do not publish them as today's timetable. The December timetable was not accessible during the original 27 December research; it was subsequently located and is recorded separately as a dated snapshot, not a live timetable.
 
 ## Fares and passes: generic operator references
 
@@ -106,7 +108,7 @@ Khetrajpur / Sambalpur Junction, Sambalpur City and Hirakud railway station appe
 
 ## Website data that must still be collected
 
-1. Current official timetable for each direction, applicable days, first/last departures and route/service notices.
+1. Reconfirm the 18 December official timetable, applicable days, first/last departures and later route/service notices with CRUT.
 2. Verified stop names, aliases in Odia/English, stop order in each direction, physical boarding-side and coordinates acquired with permission or a usable open licence.
 3. Current origin–destination fares, AC/non-AC classification, payment options, pass eligibility and discount terms.
 4. Accessibility for each actual stop and vehicle; safe crossings, ramps, step heights, shelter and lighting.

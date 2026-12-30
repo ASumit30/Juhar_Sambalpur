@@ -4,7 +4,7 @@ V02,High,Library duplicates,University-library map names and Prof. B. Behera lab
 V03,High,Institutional access,University libraries and study rooms are not automatically available to outside students.
 V04,High,Scholarships,"Rules, deadlines, eligibility and amounts are scheme- and year-specific; do not promise awards."
 V05,High,Admissions,SAMS covers participating programmes; institutions and courses can use different admissions pathways.
-V06,High,District school coverage,"District directory pages 0–5 captured (57 rows); reconcile against UDISE+ and RTE, as district directory is incomplete."
+V06,High,District school coverage,"A historical UDISE-derived snapshot adds 1,513 unique codes; year unknown and 145 blocks blank. Reconcile with current UDISE+ and RTE data before claiming current coverage."
 V07,High,Old directory records,"Check current institution names, affiliations, approvals, campuses and operation against institutions and official regulators."
 V08,Medium,Institution identity,"NSCB College contact page and district directory give Putibandha, Dhanupali; state higher-education directory lists similarly named college under Rengali. Confirm whether an error or different institutions."
 V09,Medium,Public library names,Sambalpur Public Library describes a location adjacent to C.S.B. Zilla School; district RTI manual describes a District Library. Confirm identities and current access.
@@ -14,4 +14,4 @@ V12,Medium,Rural coverage,"Research more school, college and study-space access 
 V13,Medium,Examination and placement claims,Use official year-specific results; do not present promotional statistics as validated outcomes.
 V14,Medium,Accessibility,"Confirm eligibility, fees, wheelchair access and current opening hours with each operator."
 V15,High,OAV Dhankauda naming,2026–27 list names OAV Kalamati while disclosure names OAV Badsinghari at Kalamati; confirm whether aliases or distinct schools.
-V16,High,School-source overlap,First 10 district schools cross-reference institution records; OAV and other records may overlap. Match official UDISE identifiers before counting unique schools.
+V16,High,School-source overlap,Seven of 67 earlier school source rows have normalized exact-name candidates; review official ID and location. No-match is not proof of closure.
