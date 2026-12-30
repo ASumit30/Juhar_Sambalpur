@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 55 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 61 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -66,6 +66,13 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_11_Verification_Issues.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Verification_Issues.csv) | 16 | Institution identity, admissions, library access and privacy follow-ups. |
 
 | [Sambalpur_Phase_11_School_Source_Records.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_School_Source_Records.csv) | 67 | District school directory snapshot and separately sourced OAV and KV records; overlaps possible. |
+
+| [Sambalpur_Phase_12_Healthcare_Emergency_Research.md](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Healthcare_Emergency_Research.md) | — | Healthcare and emergency source analysis; not a live directory. |
+| [Sambalpur_Phase_12_Public_Facility_Source_Records.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Public_Facility_Source_Records.csv) | 47 | Historical government facility records; status unverified. |
+| [Sambalpur_Phase_12_Map_Leads.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Map_Leads.csv) | 90 | Healthcare map leads; not verified for patient use. |
+| [Sambalpur_Phase_12_Contact_References.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Contact_References.csv) | 7 | Emergency and administrative contact references; roles differ. |
+| [Sambalpur_Phase_12_Source_Register.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Source_Register.csv) | 13 | Documentary sources and limitations. |
+| [Sambalpur_Phase_12_Verification_Issues.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_Verification_Issues.csv) | 16 | Emergency, identity, licensing, current service and privacy checks. |
 
 ## Reading this collection
 

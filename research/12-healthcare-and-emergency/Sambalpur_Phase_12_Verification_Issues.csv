@@ -1,0 +1,17 @@
+issue_id,priority,subject,next_action
+V01,Critical,Emergency capability,"Map listings or historic CHC records do not establish 24-hour casualty, staff, beds, oxygen or treatment capability."
+V02,High,Current contact numbers,Confirm numbers directly with responsible authority and record role; administrative numbers are not casualty numbers.
+V03,High,Facility classification,DHH list calls Themara and Debalipali CHCs; older health PDF calls them PHCs. Confirm current classification.
+V04,High,Rairakhol identity,RTI manual says sub-divisional hospital while older department list says CHC Redhakhol. Confirm whether same facility or different.
+V05,High,Government facility counts,State department table and 2026 district survey report use different counts and categories; do not combine as a current count.
+V06,High,Geography and duplicate listings,"Confirm exact locations, district boundaries and whether similarly named map entries are the same facility."
+V07,High,Pharmacy and Jan Aushadhi,"Map listings do not establish license, stock, hours, programme participation or emergency medicine access."
+V08,Critical,Blood availability,"Blood bank map results do not establish licensing, compatibility, type, stock or real-time availability; use official blood bank sources and call."
+V09,High,Coverage and pricing,"Do not assume empanelment, government scheme coverage, fees or cashless care. Check current official scheme and hospital."
+V10,High,Accessibility,"Confirm accessible entrances, transport, hours and language support with facility."
+V11,Critical,Privacy,"Never store patient names, diagnoses, phone numbers, documents or exact treatment histories in the public repo."
+V12,High,Clinical advice and links,"Healthcare directory does not provide medical diagnosis, prescribe treatment or replace emergency services."
+V13,Medium,Maternal child referral,Verify 102 and 108 current routing and access constraints before public display.
+V14,High,DHH address quality,DHH contact page shows questionable PIN and dated footer; verify current address with institution before displaying.
+V15,Medium,Rural block coverage,Compare all 45 historical records and subcentre lists against current district health authority data before publication.
+V16,High,Publication gate,"Only publish actionable clinical contacts after independent current verification, owner confirmation and a visible review date."
