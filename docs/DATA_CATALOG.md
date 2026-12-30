@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 85 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 94 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -97,6 +97,15 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_14_Local_Service_Leads.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Local_Service_Leads.csv) | 20 | Unverified candidate businesses; reuse rights and accuracy require checks. |
 | [Sambalpur_Phase_14_Source_Register.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Source_Register.csv) | 26 | Provider, government and regulator sources with evidence limitations. |
 | [Sambalpur_Phase_14_Verification_Issues.csv](../research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Verification_Issues.csv) | 24 | Open jurisdiction, accuracy, safety, access and licensing checks. |
+| [Sambalpur_Phase_15_Public_Safety_Disaster_Research.md](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Public_Safety_Disaster_Research.md) | — | Safety research, official warning sources and source-version limitations. |
+| [Sambalpur_Phase_15_Contact_Observations.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Contact_Observations.csv) | 17 | Official and historical contact observations; no calls tested. |
+| [Sambalpur_Phase_15_Police_Station_Names.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Police_Station_Names.csv) | 26 | District-listed station names; addresses and jurisdiction unverified. |
+| [Sambalpur_Phase_15_Historical_Flood_Shelter_Leads.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Historical_Flood_Shelter_Leads.csv) | 4 | Historical shelter names; not verified or current evacuation destinations. |
+| [Sambalpur_Phase_15_Historical_Flood_Planning_Areas.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Historical_Flood_Planning_Areas.csv) | 5 | Historical planning estimates; not a live flood or risk map. |
+| [Sambalpur_Phase_15_Hazard_And_Action_Records.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Hazard_And_Action_Records.csv) | 21 | Source-linked hazards and cautious starting guidance. |
+| [Sambalpur_Phase_15_Alert_And_Information_Sources.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Alert_And_Information_Sources.csv) | 9 | Official alert and historic information sources; no live feed implemented. |
+| [Sambalpur_Phase_15_Source_Register.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Source_Register.csv) | 28 | Government and provider sources with specific evidence limits. |
+| [Sambalpur_Phase_15_Verification_Issues.csv](../research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Verification_Issues.csv) | 26 | Open emergency, shelter, data quality, access and publication checks. |
 
 ## Reading this collection
 

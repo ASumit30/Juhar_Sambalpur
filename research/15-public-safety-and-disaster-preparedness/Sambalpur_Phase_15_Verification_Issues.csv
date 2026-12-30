@@ -1,0 +1,27 @@
+issue_id,priority,topic,open_check,suggested_verifier,status,checked_ist
+P15-I01,Critical,Emergency contacts,"Verify the official numbers, routing, language and accessibility directly with the responsible services.",Authorities; controlled non-emergency verification,Open,2026-12-30
+P15-I02,Critical,District emergency line,"Confirm 1800-3456723 current purpose, hours, coverage, ownership and fallback.",District emergency operation centre,Open,2026-12-30
+P15-I03,Critical,1077 and 1070,Check whether the older district and state numbers route correctly today; do not promote historical observations as live.,District and state disaster authorities,Open,2026-12-30
+P15-I04,High,DEOC office versus dispatch,Confirm whether 0663-2412407 remains an office line; do not label it an emergency dispatch number.,District emergency operation centre,Open,2026-12-30
+P15-I05,Critical,Shelter activation,Confirm whether each of four plan-listed shelters exists and when each is activated for a specific event.,District administration and shelter managers,Open,2026-12-30
+P15-I06,Critical,Shelter route and capacity,"Verify precise entry, accessible route, capacity, opening rules, water and current conditions during each event.",District administration and local responders,Open,2026-12-30
+P15-I07,High,Plan version inconsistency,Resolve 2025–26 cover/catalogue versus 2023–24 page footers; find any later Sambalpur plan.,OSDMA and district authorities,Open,2026-12-30
+P15-I08,High,Talbhatapara naming,Determine whether the 2022–23 Talbhatapara and 2025–26-labelled Samleswari College records refer to the same shelter.,District administration,Open,2026-12-30
+P15-I09,High,Police locations,"Confirm the 26 names, correct station locations, official public numbers and area coverage.",Sambalpur Police,Open,2026-12-30
+P15-I10,High,Fire stations,"Obtain current official station list, boundaries and public contacts; older district resource listings may be stale.",Odisha Fire and Emergency Services,Open,2026-12-30
+P15-I11,High,Flood risk resolution,Obtain current authorised ward/village-level risk and maps; retain older planning estimates only as historical context.,District disaster authority,Open,2026-12-30
+P15-I12,High,River and dam data,Locate the authoritative current Hirakud release and local river warning sources and usable licences.,Water Resources Department and district authority,Open,2026-12-30
+P15-I13,High,Warning feed access,"Check SACHET source terms, geographic coverage, current feed access and eligible use before building an integration.",NDMA SACHET,Open,2026-12-30
+P15-I14,Critical,Warning updates,"Define expiry, updates, cancellations, deduplication, language, stale-data and upstream failure behaviour.",Official feed specification and product review,Open,2026-12-30
+P15-I15,High,IMD page access,Resolve direct live retrieval failure and identify an authoritative working district warning URL.,IMD Bhubaneswar,Open,2026-12-30
+P15-I16,High,Local-language alerts,"Review Odia, Sambalpuri/Kosli, Hindi and English emergency wording and avoid meaning changes.",Local speakers and official responders,Open,2026-12-30
+P15-I17,High,Accessibility,"Test screen readers, contrast, readable language, low bandwidth and non-smartphone alternatives.",Users and accessibility specialists,Open,2026-12-30
+P15-I18,High,Medical review,Have medical professionals and district health authorities review first-aid content before public launch.,District health officials and clinicians,Open,2026-12-30
+P15-I19,High,Privacy and moderation,"Prevent publication of names, phone numbers, photos or precise locations of victims without consent.",Project privacy and moderation policy,Open,2026-12-30
+P15-I20,High,Crowd reports,"Do not auto-publish community reports as official warnings; define evidence, moderator and correction workflow.",Project maintainers and authorities,Open,2026-12-30
+P15-I21,Medium,Heat plans,"Obtain current district heat action plans, drinking water points and activation details.",District administration and OSDMA,Open,2026-12-30
+P15-I22,Medium,Flood shelter inclusivity,"Verify step-free access, toilets, privacy, family support and animal arrangements during activation.",District authority and shelter managers,Open,2026-12-30
+P15-I23,High,Volunteer organisations,"Confirm authorisation, contacts and activity with organisations; do not copy old individual volunteer numbers.",District authorities and organisations,Open,2026-12-30
+P15-I24,High,Service degradation,Provide a clear source-unavailable state and official fallback rather than implying there is no danger.,Product maintenance and testing,Open,2026-12-30
+P15-I25,Medium,Neighbourhood reports,Define verified incident boundaries and road-closure publication rules; do not derive them from old vulnerability tables.,Municipal and police authorities,Open,2026-12-30
+P15-I26,High,Ongoing review,"Assign a named owner, review interval and emergency correction mechanism for high-stakes information.",Project maintainers,Open,2026-12-30
