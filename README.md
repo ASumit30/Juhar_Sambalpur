@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **73 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **79 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -45,6 +45,7 @@ Each phase contains a written report and the supporting structured records. Toge
 | 10 | Shopping and markets — online research | [Shopping and markets report](research/10-shopping-and-markets/Sambalpur_Phase_10_Shopping_Markets_Research.md) | [Phase 10 files](research/10-shopping-and-markets/) |
 | 11 | Education and student life | [Education and student life report](research/11-education-and-student-life/Sambalpur_Phase_11_Education_Student_Life_Research.md) | [Phase 11 files](research/11-education-and-student-life/) |
 | 12 | Healthcare and emergency help | [Healthcare and emergency report](research/12-healthcare-and-emergency/Sambalpur_Phase_12_Healthcare_Emergency_Research.md) | [Phase 12 files](research/12-healthcare-and-emergency/) |
+| 13 | Government and citizen services | [Citizen services report](research/13-government-and-citizen-services/Sambalpur_Phase_13_Government_Citizen_Services_Research.md) | [Phase 13 files](research/13-government-and-citizen-services/) |
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
 

@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 73 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 79 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -85,6 +85,12 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_11_Official_School_Code_Checks_2026-12-30.csv](../research/11-education-and-student-life/Sambalpur_Phase_11_Official_School_Code_Checks_2026-12-30.csv) | 18 | Dated government school-code observations compared to historical records; not a current directory. |
 | [Sambalpur_Phase_12_2026_Tender_Facility_Observations.csv](../research/12-healthcare-and-emergency/Sambalpur_Phase_12_2026_Tender_Facility_Observations.csv) | 11 | 2026 works tender references; identities and services not verified. |
 | [Sambalpur_Research_Followup_2026-12-30.md](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-30.md) | — | School, healthcare and transport follow-up with source limitations. |
+| [Sambalpur_Phase_13_Government_Citizen_Services_Research.md](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Government_Citizen_Services_Research.md) | — | Government services research, citizen journeys and source conflicts. |
+| [Sambalpur_Phase_13_Service_Records.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Service_Records.csv) | 38 | Dated service starting points; requirements and availability need rechecking. |
+| [Sambalpur_Phase_13_Office_Observations.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Office_Observations.csv) | 6 | Address/contact observations; office locations and counters not field verified. |
+| [Sambalpur_Phase_13_Administrative_Units.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Administrative_Units.csv) | 21 | Source-listed subdivisions, blocks and tahasils; no boundaries or counters inferred. |
+| [Sambalpur_Phase_13_Source_Register.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Source_Register.csv) | 35 | Primary sources and limitations for this phase. |
+| [Sambalpur_Phase_13_Verification_Issues.csv](../research/13-government-and-citizen-services/Sambalpur_Phase_13_Verification_Issues.csv) | 16 | Unresolved eligibility, address, jurisdiction, fee and access checks. |
 
 ## Reading this collection
 
