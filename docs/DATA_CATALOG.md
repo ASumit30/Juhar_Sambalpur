@@ -134,10 +134,10 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Research_Followup_2026-12-31.csv](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.csv) | 24 | Updated status snapshot for every item in the 30 December cross-phase audit. |
 
 | [Sambalpur_Research_Followup_2027-01-01.md](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2027-01-01.md) | — | Targeted online rechecks, event corrections and honest status of outstanding verification. |
-| [Sambalpur_Online_Evidence_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Online_Evidence_2027-01-01.csv) | 32 | Dated source checks and precise remaining actions; no calls or fieldwork. |
+| [Sambalpur_Online_Evidence_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Online_Evidence_2027-01-01.csv) | 38 | Dated source checks and precise remaining actions; no calls or fieldwork. |
 | [Sambalpur_Master_Verification_Backlog_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Master_Verification_Backlog_2027-01-01.csv) | 254 | Consolidated issue entries; overlapping source records, not unique problems. Most were not individually rechecked in this pass. |
 | [Sambalpur_Authority_Followups_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Authority_Followups_2027-01-01.csv) | 14 | Public contact channels and grouped questions; none contacted or test-called. |
-| [Sambalpur_Source_Rights_Inventory_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Source_Rights_Inventory_2027-01-01.csv) | 1111 | Automatically extracted candidate URLs with explicit rights-review status; not a complete licence assessment. |
+| [Sambalpur_Source_Rights_Inventory_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Source_Rights_Inventory_2027-01-01.csv) | 1113 | Automatically extracted candidate URLs with explicit rights-review status; not a complete licence assessment. |
 
 ## Reading this collection
 
