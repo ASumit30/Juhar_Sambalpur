@@ -5,7 +5,7 @@ P16-I03,High,Knowledge Hub,"Check whether the career centre, library and counsel
 P16-I04,High,Individual vacancies,"Verify employer identity, eligibility, closing time, application URL and location before listing any opening.",Issuer of each official notice,Open,2026-12-30
 P16-I05,High,Job fraud,"Document a moderation, scam reporting and takedown process; never collect OTPs or passwords.","NCS, cybercrime portal and project maintainers",Open,2026-12-30
 P16-I06,High,Recruitment expiry,"Automatically expire dated notices and display original date, latest check and corrections.",Project maintainers,Open,2026-12-30
-P16-I07,High,RRB migration,Find and verify the new Bhubaneswar board-specific URL; do not treat the old rrbbbs site as current.,Railway Recruitment Board and Ministry of Railways,Open,2026-12-30
+P16-I07,High,RRB migration,The Ministry of Railways RRB Bhubaneswar page is https://rrb.indianrailways.gov.in/bhubaneswar. Recheck individual CENs for future opportunities.,https://rrb.indianrailways.gov.in/bhubaneswar,Resolved as dated source check,2027-01-01
 P16-I08,High,Apprenticeship eligibility,Distinguish Apprenticeship India and NATS; verify qualification and programme-specific requirements.,Relevant apprenticeship authority,Open,2026-12-30
 P16-I09,High,ITI identities,Verify every 2024 exam-mapping institution name and code against current DGT/SAMS and the institution.,SAMS and training authorities,Open,2026-12-30
 P16-I10,High,ITI offerings,"Verify current affiliation, trades, seats, fee, accessibility and admission dates; exam centres are not addresses.","DGT, SAMS and institutions",Open,2026-12-30

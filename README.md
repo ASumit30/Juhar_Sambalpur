@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **111 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **122 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Each phase contains a written report and the supporting structured records. Toge
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
 
-The [cross-phase verification audit](research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.md) preserves the original gap review. The [31 December follow-up](research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.md) revisits all 24 items, adds Phase 19 event research, and records which details still need operator, authority or field confirmation.
+The [1 January 2027 research follow-up](research/verification-and-reconciliation/Sambalpur_Research_Followup_2027-01-01.md) corrects event evidence, adds official source checks, and links a [master backlog](research/verification-and-reconciliation/Sambalpur_Master_Verification_Backlog_2027-01-01.csv), [authority follow-up sheet](research/verification-and-reconciliation/Sambalpur_Authority_Followups_2027-01-01.csv), and source-rights inventory. The backlog preserves overlapping issue records; it is not a count of unique problems.
 
 ### Read the data carefully
 

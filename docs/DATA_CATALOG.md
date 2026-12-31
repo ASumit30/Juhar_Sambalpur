@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 117 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 122 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -128,10 +128,16 @@ The individual files retain their original source references and checked dates. 
 
 | [Sambalpur_Phase_19_Community_Events_Research.md](../research/19-community-events-and-activities/Sambalpur_Phase_19_Community_Events_Research.md) | — | Community-event and festival research; government procurement notices are not proof of visitor schedules or event delivery. |
 | [Sambalpur_Phase_19_Community_Event_Calendar.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Community_Event_Calendar.csv) | 6 | Dated and seasonal event records with date/venue conflicts and evidence limitations retained. |
-| [Sambalpur_Phase_19_Source_Register.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Source_Register.csv) | 10 | Official, news and attributed platform sources with source-specific limitations. |
+| [Sambalpur_Phase_19_Source_Register.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Source_Register.csv) | 15 | Official, news and attributed platform sources with source-specific limitations. |
 | [Sambalpur_Phase_19_Verification_Issues.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Verification_Issues.csv) | 10 | Open visitor-programme, venue, date, access and current-status checks. |
 | [Sambalpur_Research_Followup_2026-12-31.md](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.md) | — | Phase 19 and cross-phase online research follow-up; field and operator confirmation remains outstanding. |
 | [Sambalpur_Research_Followup_2026-12-31.csv](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.csv) | 24 | Updated status snapshot for every item in the 30 December cross-phase audit. |
+
+| [Sambalpur_Research_Followup_2027-01-01.md](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2027-01-01.md) | — | Targeted online rechecks, event corrections and honest status of outstanding verification. |
+| [Sambalpur_Online_Evidence_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Online_Evidence_2027-01-01.csv) | 32 | Dated source checks and precise remaining actions; no calls or fieldwork. |
+| [Sambalpur_Master_Verification_Backlog_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Master_Verification_Backlog_2027-01-01.csv) | 254 | Consolidated issue entries; overlapping source records, not unique problems. Most were not individually rechecked in this pass. |
+| [Sambalpur_Authority_Followups_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Authority_Followups_2027-01-01.csv) | 14 | Public contact channels and grouped questions; none contacted or test-called. |
+| [Sambalpur_Source_Rights_Inventory_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Source_Rights_Inventory_2027-01-01.csv) | 1111 | Automatically extracted candidate URLs with explicit rights-review status; not a complete licence assessment. |
 
 ## Reading this collection
 

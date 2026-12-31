@@ -13,5 +13,5 @@ V11,High,Minor student privacy,"Do not collect or publish student names, contact
 V12,Medium,Rural coverage,"Research more school, college and study-space access across Bamra, Kuchinda, Rairakhol, Jamankira and other blocks."
 V13,Medium,Examination and placement claims,Use official year-specific results; do not present promotional statistics as validated outcomes.
 V14,Medium,Accessibility,"Confirm eligibility, fees, wheelchair access and current opening hours with each operator."
-V15,High,OAV Dhankauda naming,2026–27 list names OAV Kalamati while disclosure names OAV Badsinghari at Kalamati; confirm whether aliases or distinct schools.
+V15,High,OAV Dhankauda naming,2027-01-01 source check: OAV Badsinghari disclosure and CBSE OAV Kalamati entry share affiliation no. 1520408 and OAVBDS group; retain aliases for these records. Confirm current operation/admissions separately: https://oav.edu.in/oav-m.php?GROUP_CODE=OAVBDS&type= ; https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/1520408
 V16,High,School-source overlap,Original name-only crosswalk has seven candidate rows. Five of the 67 earlier school-source rows now have school-issued UDISE codes; confirm present details and resolve remaining names.

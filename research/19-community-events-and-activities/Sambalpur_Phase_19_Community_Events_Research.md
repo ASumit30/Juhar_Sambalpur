@@ -1,6 +1,6 @@
 # Phase 19 — Community events and activity calendar
 
-**Research checked:** 31 December 2026 (India time)  
+**Research checked:** 31 December 2026; targeted event corrections on 1 January 2027 (India time)  
 **Scope:** public cultural, book-fair and community-event listings in Sambalpur city/district, plus Bargarh Dhanu Yatra as a clearly labelled nearby out-of-district lead. Sports competitions already recorded in Phase 18 are cross-referenced rather than duplicated.  
 **Status:** desk research from official event pages, government notices and one ticketing-platform listing. Event occurrence, live ticket availability, access and safety were not field-checked.
 
@@ -10,7 +10,7 @@
 
 Sambalpur Municipal Corporation’s 10 December 2026 tender notice for stage décor states **4–11 January 2027 at Birsa Munda Ground, Ainthapali** and names Lok Mahotsav, Youth Festival and Pallishree Mela in the scope.
 
-The District Administration/Zilla Parishad’s tentage tender for Lok Mahotsav states **4–8 January at PHED Ground** in its tender-call text, while its terms of reference say **4–11 January at PHED Ground**. These are official documents with conflicting details. The records keep both claims; no source reviewed identifies Birsa Munda Ground and PHED Ground as the same venue or supplies a final visitor programme.
+The District Administration/Zilla Parishad’s tentage tender for Lok Mahotsav states **4–8 January at PHED Ground** in its tender-call text, while its terms of reference say **4–11 January at PHED Ground**. These are official documents with conflicting details. The records keep both claims; no official source reviewed confirms that Birsa Munda Ground and PHED Ground are the same venue or supplies a final visitor programme. A third-party Odisha Plus listing describes them as aliases, but it is not an organiser notice and is filed under a Sundargarh URL; this remains a lead.
 
 **Publishing rule:** show the event as a scheduled notice with the source conflict attached. Do not choose a venue alias, claim a daily programme, state visitor hours or promise free entry until the organiser publishes a visitor-facing final notice.
 
@@ -22,7 +22,7 @@ The source gives procurement information rather than public admission rules. Pub
 
 ### Sambalpur Book Fair 2027
 
-The National Book Trust’s current event page lists **30 January–7 February 2027**, **9:00 AM–6:00 PM daily**, at **PHD Grounds, Ainthapali**. It invites visitors to register online for a visitor pass and lists exhibitor stall booking through **10 January 2027**. The page does not state a visitor ticket price. Its terms allow the organiser to alter, postpone or cancel the fair, so recheck the page before travel.
+The National Book Trust’s current event page lists **30 January–7 February 2027**, **9:00 AM–6:00 PM daily**, at **PHD Grounds, Ainthapali**. It invites visitors to register online for a visitor pass and lists exhibitor stall booking through **10 January 2027**. The page does not state a visitor ticket price. The event heading says 2027, but its embedded exhibitor terms carry a 2026 heading, so the applicable terms should be confirmed with NBT. The terms allow the organiser to alter, postpone or cancel the fair, so recheck the page before travel.
 
 “PHD” on the NBT page is preserved as written; it is not silently merged with “PHED Ground” from the Zilla Parishad event tenders or “Birsa Munda Ground” from the SMC tender.
 
@@ -34,7 +34,9 @@ This is a platform listing, not an independently confirmed event notice. Because
 
 ### Nearby Bargarh Dhanu Yatra — out of district
 
-A 13 October 2026 news report says the Dhanu Yatra Mahotsav Samiti decided on **12–22 January 2027** for the 78th edition. Odisha Tourism’s event calendar also carries a Dhanu Jatra card dated **24 December–3 January**, but the card does not identify the year and conflicts with the reported 2027 decision. Bargarh is outside Sambalpur district. Keep this as a conflicting nearby lead until the organiser or Bargarh district administration posts a current programme.
+Reports in October 2026 attribute **12–22 January 2027** to a committee decision, but the government’s [Incredible India event page](https://www.incredibleindia.gov.in/en/festivals-and-events/odisha/dhanu-jatra) displays **28 December 2026–7 January 2027**. Odisha Tourism’s separate events card says **24 December–3 January** without a year. A dated 2027 organiser programme was not located, so the dates remain unresolved.
+
+The earlier version of this report called the 2027 event the **78th**. That label is disputed: [another news report](https://odishatv.in/odisha/bargarh-dhanu-yatra-2027-dates-announced-selection-of-kansa-under-review-12674204) calls it the **79th**, while [contemporaneous reporting](https://sambadenglish.com/latest-news/selected-candidates-list-out-for-world-famous-dhanu-yatra-sushil-meher-grabs-spotlight-as-new-kansa-10784500) described the 2025–26 event as the 78th. The festival site displays a 78th-year programme without a clear 2027 date. The edition number is withheld pending organiser confirmation. Bargarh is outside Sambalpur district.
 
 ### Sital Sasthi
 
@@ -63,9 +65,9 @@ A district-wide, maintained public events calendar was not found. The current us
 ## Files in this phase
 
 - [Event and activity records](Sambalpur_Phase_19_Community_Event_Calendar.csv) — six dated or seasonal records, with source conflicts retained.
-- [Source register](Sambalpur_Phase_19_Source_Register.csv) — ten official and attributed sources.
+- [Source register](Sambalpur_Phase_19_Source_Register.csv) — fifteen official, organiser-associated and attributed sources.
 - [Verification issues](Sambalpur_Phase_19_Verification_Issues.csv) — ten open checks.
 
 ## Next research step
 
-Phase 19 completes the planned subject-area sequence. The remaining work is a cross-phase source and status reconciliation, followed by the operator/authority and field checks marked in the issue registers. Website work should begin after that research pass is complete.
+Phase 19 provides a researched event snapshot; visitor terms, venue identity, event dates and other items in the verification register remain open. See the 1 January 2027 cross-phase follow-up for the full backlog and current evidence.
