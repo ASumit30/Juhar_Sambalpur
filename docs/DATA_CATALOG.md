@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 111 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 117 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -125,6 +125,13 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_18_Sports_Calendar_And_Training_Leads.csv](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Sports_Calendar_And_Training_Leads.csv) | 28 | Twenty university calendar entries plus participation, tournament, pathway and directory leads; not all are open or current. |
 | [Sambalpur_Phase_18_Source_Register.csv](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Source_Register.csv) | 11 | Government, university, state-association and third-party directory sources with limits. |
 | [Sambalpur_Phase_18_Verification_Issues.csv](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Verification_Issues.csv) | 12 | Open entry, age-rule, access, coaching and current-status checks. |
+
+| [Sambalpur_Phase_19_Community_Events_Research.md](../research/19-community-events-and-activities/Sambalpur_Phase_19_Community_Events_Research.md) | — | Community-event and festival research; government procurement notices are not proof of visitor schedules or event delivery. |
+| [Sambalpur_Phase_19_Community_Event_Calendar.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Community_Event_Calendar.csv) | 6 | Dated and seasonal event records with date/venue conflicts and evidence limitations retained. |
+| [Sambalpur_Phase_19_Source_Register.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Source_Register.csv) | 10 | Official, news and attributed platform sources with source-specific limitations. |
+| [Sambalpur_Phase_19_Verification_Issues.csv](../research/19-community-events-and-activities/Sambalpur_Phase_19_Verification_Issues.csv) | 10 | Open visitor-programme, venue, date, access and current-status checks. |
+| [Sambalpur_Research_Followup_2026-12-31.md](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.md) | — | Phase 19 and cross-phase online research follow-up; field and operator confirmation remains outstanding. |
+| [Sambalpur_Research_Followup_2026-12-31.csv](../research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.csv) | 24 | Updated status snapshot for every item in the 30 December cross-phase audit. |
 
 ## Reading this collection
 

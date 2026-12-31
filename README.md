@@ -51,12 +51,11 @@ Each phase contains a written report and the supporting structured records. Toge
 | 16 | Jobs, skills and local enterprise | [Jobs and enterprise report](research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Jobs_Skills_Enterprise_Research.md) | [Phase 16 files](research/16-jobs-skills-and-local-enterprise/) |
 | 17 | Sports and active recreation | [Sports and active recreation report](research/17-sports-and-active-recreation/Sambalpur_Phase_17_Sports_Active_Recreation_Research.md) | [Phase 17 files](research/17-sports-and-active-recreation/) |
 | 18 | Community sports calendars and participation pathways | [Phase 18 report](research/18-community-sports-and-calendars/Sambalpur_Phase_18_Community_Sports_Calendar_Research.md) | [Phase 18 files](research/18-community-sports-and-calendars/) |
+| 19 | Community events and activity calendar | [Phase 19 report](research/19-community-events-and-activities/Sambalpur_Phase_19_Community_Events_Research.md) | [Phase 19 files](research/19-community-events-and-activities/) |
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
 
-The [cross-phase verification audit](research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.md) adds an 18 December 2026 Ama Bus timetable snapshot, a historical UDISE-derived school dataset and a source-backed review of outstanding gaps.
-
-The [latest source follow-up](research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-30.md) adds school identifier checks and 2026 healthcare facility evidence.
+The [cross-phase verification audit](research/verification-and-reconciliation/Sambalpur_Research_Gap_Audit_2026-12-30.md) preserves the original gap review. The [31 December follow-up](research/verification-and-reconciliation/Sambalpur_Research_Followup_2026-12-31.md) revisits all 24 items, adds Phase 19 event research, and records which details still need operator, authority or field confirmation.
 
 ### Read the data carefully
 
@@ -79,9 +78,9 @@ Later, if we can collect and verify enough data, the project could add community
 
 ## What comes next
 
-1. **Complete the research:** work through the remaining sectors and reconcile conflicting records.
-2. **Verify locally:** confirm locations, access, routes, opening hours and services with people and responsible organisations.
-3. **Design the first website:** make the information easy to browse on a phone, especially for a first-time visitor.
+1. **Close the high-impact checks:** get organiser/operator answers for volatile events and transit conflicts, and confirm access and capability claims with responsible organisations.
+2. **Finish the source-rights register:** record licences, permissions and review dates for every source used in a public listing.
+3. **Design the first website:** start after the research baseline and required high-impact confirmations have been reviewed; make the information easy to browse on a phone.
 4. **Invite community contributions:** make corrections and submissions easy to review, attribute and update.
 5. **Explore GPS and hiking statistics later:** only after the data, permissions and product foundations are ready.
 
