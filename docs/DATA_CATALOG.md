@@ -141,7 +141,7 @@ The individual files retain their original source references and checked dates. 
 
 | [Sambalpur_Completion_Review_2027-01-01.md](../research/verification-and-reconciliation/Sambalpur_Completion_Review_2027-01-01.md) | — | Later review of all phase issue entries, additional source checks, remaining limits and per-phase release boundaries. |
 | [Sambalpur_Issue_Desk_Triage_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Issue_Desk_Triage_2027-01-01.csv) | 254 | Each overlapping issue has a primary next dependency and a specific publication gate; description triage does not imply claim verification. |
-| [Sambalpur_Additional_Evidence_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Additional_Evidence_2027-01-01.csv) | 27 | New, dated source observations with explicit limits and linked issue IDs. |
+| [Sambalpur_Additional_Evidence_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Additional_Evidence_2027-01-01.csv) | 45 | New, dated source observations with explicit limits and linked issue IDs. |
 | [Sambalpur_Priority_Source_Policies_2027-01-01.csv](../research/verification-and-reconciliation/Sambalpur_Priority_Source_Policies_2027-01-01.csv) | 10 | Source-family policies and asset-level permissions still to review; not legal clearance. |
 | [Sambalpur_Unsents_Organiser_Questions_2027-01-01.md](../research/verification-and-reconciliation/Sambalpur_Unsents_Organiser_Questions_2027-01-01.md) | — | Seven prepared, unsent questions to organisations, with public contact sources and limitations. |
 
