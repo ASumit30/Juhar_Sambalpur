@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **103 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **107 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ Each phase contains a written report and the supporting structured records. Toge
 | 14 | Daily essentials and utilities | [Daily essentials report](research/14-daily-essentials-and-utilities/Sambalpur_Phase_14_Daily_Essentials_Utilities_Research.md) | [Phase 14 files](research/14-daily-essentials-and-utilities/) |
 | 15 | Public safety and disaster preparedness | [Public safety report](research/15-public-safety-and-disaster-preparedness/Sambalpur_Phase_15_Public_Safety_Disaster_Research.md) | [Phase 15 files](research/15-public-safety-and-disaster-preparedness/) |
 | 16 | Jobs, skills and local enterprise | [Jobs and enterprise report](research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Jobs_Skills_Enterprise_Research.md) | [Phase 16 files](research/16-jobs-skills-and-local-enterprise/) |
+| 17 | Sports and active recreation | [Sports and active recreation report](research/17-sports-and-active-recreation/Sambalpur_Phase_17_Sports_Active_Recreation_Research.md) | [Phase 17 files](research/17-sports-and-active-recreation/) |
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
 

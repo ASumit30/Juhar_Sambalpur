@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 103 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 107 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -115,6 +115,11 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_16_Dated_Opportunity_Observations.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Dated_Opportunity_Observations.csv) | 4 | Upcoming or historical observations; no open application verified. |
 | [Sambalpur_Phase_16_Source_Register.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Source_Register.csv) | 37 | Government and provider references with evidence limitations. |
 | [Sambalpur_Phase_16_Verification_Issues.csv](../research/16-jobs-skills-and-local-enterprise/Sambalpur_Phase_16_Verification_Issues.csv) | 26 | Open accuracy, eligibility, safety, privacy and maintenance work. |
+
+| [Sambalpur_Phase_17_Sports_Active_Recreation_Research.md](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Sports_Active_Recreation_Research.md) | — | Parks, playfields, sports facilities and participation pathways; desk research only. |
+| [Sambalpur_Phase_17_Sports_Active_Recreation_Records.csv](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Sports_Active_Recreation_Records.csv) | 28 | Official inventory entries, historical facilities and project leads; not a count of confirmed public venues. |
+| [Sambalpur_Phase_17_Source_Register.csv](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Source_Register.csv) | 13 | Government, institutional and dated reporting sources with evidence limits. |
+| [Sambalpur_Phase_17_Verification_Issues.csv](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Verification_Issues.csv) | 20 | Open access, status, identity, project and inclusion checks. |
 
 ## Reading this collection
 
