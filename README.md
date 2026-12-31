@@ -28,7 +28,7 @@ This is a **research repository**. It is not yet a live guide, booking service o
 
 ## The research so far
 
-Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **122 research files**. It is a working collection, not a finished directory.
+Each phase contains a written report and the supporting structured records. Together with the original outdoor research and starter database, the archive preserves **127 research files**. It is a working collection, not a finished directory.
 
 | Phase | Area | Start here | Data folder |
 | --- | --- | --- | --- |
@@ -54,6 +54,8 @@ Each phase contains a written report and the supporting structured records. Toge
 | 19 | Community events and activity calendar | [Phase 19 report](research/19-community-events-and-activities/Sambalpur_Phase_19_Community_Events_Research.md) | [Phase 19 files](research/19-community-events-and-activities/) |
 
 The [data catalogue](docs/DATA_CATALOG.md) describes every file, including the historical bus archive. The [file manifest](docs/RESEARCH_FILE_MANIFEST.csv) records the size and SHA-256 checksum of each research file.
+
+The later [research completion review](research/verification-and-reconciliation/Sambalpur_Completion_Review_2027-01-01.md) triages all 254 overlapping issue entries and adds 27 source observations. It distinguishes issue review from factual verification: 148 entries still received no new claim-specific verification in that pass. Read the [triage sheet](research/verification-and-reconciliation/Sambalpur_Issue_Desk_Triage_2027-01-01.csv), [source-policy review](research/verification-and-reconciliation/Sambalpur_Priority_Source_Policies_2027-01-01.csv), and [unsent authority questions](research/verification-and-reconciliation/Sambalpur_Unsents_Organiser_Questions_2027-01-01.md) before considering an item ready for public use.
 
 The [1 January 2027 research follow-up](research/verification-and-reconciliation/Sambalpur_Research_Followup_2027-01-01.md) corrects event evidence, adds official source checks, and links a [master backlog](research/verification-and-reconciliation/Sambalpur_Master_Verification_Backlog_2027-01-01.csv), [authority follow-up sheet](research/verification-and-reconciliation/Sambalpur_Authority_Followups_2027-01-01.csv), and source-rights inventory. The backlog preserves overlapping issue records; it is not a count of unique problems.
 
