@@ -4,7 +4,7 @@ This is a desk-research and reconciliation update for Juhar SAMBALPUR, checked i
 
 ## What was checked
 
-The [online evidence register](Sambalpur_Online_Evidence_2027-01-01.csv) records **38** targeted evidence checks with source, finding and remaining action. Notable findings:
+The [online evidence register](Sambalpur_Online_Evidence_2027-01-01.csv) records **49** targeted evidence checks with source, finding and remaining action. Notable findings:
 
 1. **RRB Bhubaneswar:** the Ministry of Railways' [board-specific website](https://rrb.indianrailways.gov.in/bhubaneswar) is accessible. The old website says it no longer receives updates. The specific replacement-URL question is resolved for this dated check.
 2. **OAV school names:** the OAV Badsinghari school disclosure and CBSE's OAV Kalamati entry share affiliation number **1520408**; CBSE also points to the OAVBDS school group. The named public affiliation records are linked; current operation, admissions and a UDISE code require separate checking.
@@ -29,17 +29,19 @@ The municipal and district Lok Mahotsav notices continue to differ on event dura
 
 ## Full backlog rather than one percentage
 
+All 24 items in the earlier cross-phase audit now have a linked evidence check in this pass; most still need a direct answer, a field check or periodic review.
+
 The [master verification backlog](Sambalpur_Master_Verification_Backlog_2027-01-01.csv) preserves **254 source entries**: 230 from 13 phase-specific registers and 24 from the prior cross-phase audit. These are issue records, not unique problems; many overlap and some are ongoing maintenance or future publication tasks.
 
 - **4** entries are resolved as bounded, dated source checks.
-- **61** entries have new linked evidence while some scope remains open or needs rechecking.
-- **189** entries were preserved but were not individually rechecked in this pass. Several older source registers have no status column; their status is recorded as unspecified rather than assumed.
+- **79** entries have new linked evidence while some scope remains open or needs rechecking.
+- **171** entries were preserved but were not individually rechecked in this pass. Several older source registers have no status column; their status is recorded as unspecified rather than assumed.
 
-This breakdown supersedes any impression that the prior 24-item audit represented all remaining work. It is not a claim that 189 unique facts are wrong.
+This breakdown supersedes any impression that the prior 24-item audit represented all remaining work. It is not a claim that 171 unique facts are wrong.
 
 ## Source rights and follow-up
 
-The [source-rights inventory](Sambalpur_Source_Rights_Inventory_2027-01-01.csv) lists **1113** candidate URLs extracted from the repository's 115 text research files and this update. It is an inventory, not an exhaustive or verified licence assessment: the PDF and ZIP were not inspected for additional links, automated extraction can include duplicate or malformed candidates, and the rights of individual assets remain unreviewed. CRUT's contact-page footer states CC BY 4.0 for website content; separately linked PDFs and third-party materials require their own rights check. The older UDISE notes report ODC-BY metadata for one dataset; recheck that resource and attribution before reuse.
+The [source-rights inventory](Sambalpur_Source_Rights_Inventory_2027-01-01.csv) lists **1119** candidate URLs extracted from the repository's 115 text research files and this update. It is an inventory, not an exhaustive or verified licence assessment: the PDF and ZIP were not inspected for additional links, automated extraction can include duplicate or malformed candidates, and the rights of individual assets remain unreviewed. CRUT's contact-page footer states CC BY 4.0 for website content; separately linked PDFs and third-party materials require their own rights check. The older UDISE notes report ODC-BY metadata for one dataset; recheck that resource and attribution before reuse.
 
 Google Maps' end-user terms and the relevant Maps Platform terms contain restrictions on copying, storage and bulk reuse; Firecrawl states that third-party data may be governed by provider-specific terms. The public [food-place research file](../08-food-and-cafes/Sambalpur_Phase_08_Food_Place_Leads.csv) contains Firecrawl map links alongside listed names and addresses, and several other public files contain Google Maps links and place leads. Review the original provider, collection terms, field provenance and intended reuse for these existing files and git history. A link alone neither proves a breach nor gives blanket permission to reuse the associated data.
 
