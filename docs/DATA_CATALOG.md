@@ -1,6 +1,6 @@
 # Research data catalogue
 
-The 107 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
+The 111 files below are the preserved research outputs. CSV row counts exclude the header and describe records, not necessarily unique places, routes or services. An empty cell in a data file means the information was not established; it is not zero or permission to guess.
 
 The individual files retain their original source references and checked dates. The ZIP is an archive, and its contents may duplicate individual files. For evidence and responsible use see [Research and verification](RESEARCH_AND_VERIFICATION.md).
 
@@ -120,6 +120,11 @@ The individual files retain their original source references and checked dates. 
 | [Sambalpur_Phase_17_Sports_Active_Recreation_Records.csv](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Sports_Active_Recreation_Records.csv) | 28 | Official inventory entries, historical facilities and project leads; not a count of confirmed public venues. |
 | [Sambalpur_Phase_17_Source_Register.csv](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Source_Register.csv) | 13 | Government, institutional and dated reporting sources with evidence limits. |
 | [Sambalpur_Phase_17_Verification_Issues.csv](../research/17-sports-and-active-recreation/Sambalpur_Phase_17_Verification_Issues.csv) | 20 | Open access, status, identity, project and inclusion checks. |
+
+| [Sambalpur_Phase_18_Community_Sports_Calendar_Research.md](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Community_Sports_Calendar_Research.md) | — | University and community sports calendar research, entry pathways and current-status conflicts; desk research only. |
+| [Sambalpur_Phase_18_Sports_Calendar_And_Training_Leads.csv](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Sports_Calendar_And_Training_Leads.csv) | 28 | Twenty university calendar entries plus participation, tournament, pathway and directory leads; not all are open or current. |
+| [Sambalpur_Phase_18_Source_Register.csv](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Source_Register.csv) | 11 | Government, university, state-association and third-party directory sources with limits. |
+| [Sambalpur_Phase_18_Verification_Issues.csv](../research/18-community-sports-and-calendars/Sambalpur_Phase_18_Verification_Issues.csv) | 12 | Open entry, age-rule, access, coaching and current-status checks. |
 
 ## Reading this collection
 
